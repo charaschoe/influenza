@@ -1,0 +1,9 @@
+{
+  "name": "influenza",
+  "private": true,
+  "type": "module",
+  "engines": { "node": "26.x" },
+  "scripts": {
+    "test": "node --test tests/*.mjs"
+  }
+}

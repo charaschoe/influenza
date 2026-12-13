@@ -85,7 +85,7 @@ Serve the repository over HTTP to load the modules and data.
 python3 -m http.server 8000
 ```
 
-Open [localhost:8000](http://localhost:8000). Run the tests with Python 3 and Node.js 22.7 or later.
+Open [localhost:8000](http://localhost:8000). Run the tests with Python 3 and Node.js 26. The Node version in `package.json` also selects the Vercel deployment runtime. The site has no build step or runtime dependencies.
 
 ```sh
 python3 -m unittest discover -s tests
