@@ -36,7 +36,7 @@ The snapshot retrieved 13 December 2026 covers January 2009 through November 202
 - Each 30° slice represents a month. January starts at twelve o’clock.
 - Time moves clockwise and outward, one full turn per year.
 - Each country has a fixed position within every slice. Open dots represent reported zeros. Gaps represent unavailable observations.
-- A Swiss grid frames the spiral with a country legend, comparison views and an interactive timeline.
+- The opening shows only the colored dots on white. Click or tap the spiral to reveal the months, country legend and intensity of each observation. Select **Compare** to bring up the four views and timeline.
 
 ### 📊 Data Views
 
@@ -53,7 +53,7 @@ For both peak views, a country needs at least eight months of detection reports 
 
 Select countries to compare them directly. In Shared peaks, selecting two or more countries limits the comparison to that group. Selecting just one shows its overlaps with any of the other five.
 
-Try **Show on chart**. In January 2017, Japan, North Korea, Germany and Iceland each recorded their highest monthly detection count of that year. The arrow cycles through other examples calculated from the data.
+Choose **Compare**, then **Shared peaks** and **Show on chart**. In January 2017, Japan, North Korea, Germany and Iceland each recorded their highest monthly detection count of that year. The arrow cycles through other examples calculated from the data.
 
 ## Technical Architecture
 
@@ -65,7 +65,7 @@ The browser loads a compact monthly JSON extract. A separate Python script handl
 
 ### Design System
 
-[Geist](https://vercel.com/font) is served locally. The six colors retain the identities of the original university presentation. Dot brightness uses a square-root curve to distinguish low values. View data gives the exact counts and percentages behind the marks.
+[Geist](https://vercel.com/font) is served locally. The six colors retain the identities of the original university presentation. After the first click, dot opacity uses a square-root curve to distinguish low values. View data gives the exact counts and percentages behind the marks.
 
 ## Live Demo
 
@@ -102,11 +102,11 @@ node --test tests/*.mjs
 
 ## Usage Instructions
 
-1. Hover over a dot or tap it to see its value in the center. The legend shows the other countries for that month.
+1. Click the spiral or focus it and press Enter. Hover over a dot or tap it to see its value in the center. The legend shows the other countries for that month.
 2. Select a month label to isolate the same month across years. Select the center or **View data** for exact figures and reporting coverage.
-3. Select a year, drag across multiple years or extend a selection with Shift and the arrow keys.
+3. Open **Compare**. Select a year, drag across multiple years or extend a selection with Shift and the arrow keys.
 4. Choose **COVID-19** to read the surveillance context and compare 2019–2023.
-5. Press Escape to release a pinned observation. **Reset** restores all countries, years and the default view.
+5. Press Escape to release a pinned observation. **Reset** restores all countries, years and the default view. The × returns to the unlabeled spiral.
 
 ## Data Sources & Methodology
 

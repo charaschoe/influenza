@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#151515">
+  <meta name="theme-color" content="#ffffff">
   <meta name="description" content="Explore influenza seasonality across six countries in an interactive radial calendar by Jonas Wienberg.">
   <title>Influenza — Jonas Wienberg</title>
   <link rel="icon" href="mark.svg">
@@ -12,33 +12,25 @@
   <script type="module" src="js/script.js"></script>
 </head>
 <body>
-  <header>
-    <h1>Influenza</h1>
-    <p>Seasonal patterns across six countries</p>
-    <nav><button data-dialog="guide">How to read</button><button data-dialog="about">About</button></nav>
-  </header>
   <main>
-    <div id="status" role="status">Loading observations…</div>
+    <div id="status" role="status"></div>
     <div id="workspace" hidden>
-      <section id="countries">
-        <div class="heading"><h2>Countries</h2><button id="allCountries">All</button></div>
-        <div id="legend"></div>
-        <div id="story">
-          <div class="heading">
-            <h2>Shared peaks</h2>
-            <button id="next" aria-label="Next shared peak" title="Next shared peak">→</button>
-          </div>
-          <p id="finding" aria-live="polite"></p>
-          <button id="locate">Show on chart</button>
-        </div>
-      </section>
-      <section id="chart" aria-label="Spiral calendar" aria-describedby="hint">
+      <header class="reveal">
+        <h1><button data-dialog="guide" aria-label="Influenza · How to read">Influenza <span>ⓘ</span></button></h1>
+        <button id="reset" hidden>Reset</button>
+        <button id="compare" aria-expanded="false" aria-controls="comparison">Compare</button>
+        <button id="exit" aria-label="Return to the spiral">×</button>
+      </header>
+      <section id="chart" aria-label="Spiral calendar">
         <svg id="plot" viewBox="0 0 800 800" aria-hidden="true"></svg>
-        <div id="months"></div>
-        <button id="center" data-dialog="records" aria-label="Inspect observations in a table"></button>
+        <button id="enter" aria-label="Explore influenza across six countries"></button>
+        <div id="months" class="reveal"></div>
+        <button class="reveal" id="center" data-dialog="records" aria-label="View data"></button>
       </section>
-      <section id="views">
-        <h2>View</h2>
+      <section id="countries" class="reveal" aria-label="Countries">
+        <div id="legend"></div>
+      </section>
+      <section id="comparison" aria-label="Compare countries and years" hidden>
         <div id="modes">
           <button data-mode="intensity">Seasonal intensity</button>
           <button data-mode="peaks">Annual peaks</button>
@@ -46,26 +38,21 @@
           <button data-mode="positivity">Test positivity</button>
         </div>
         <p id="description"></p>
-        <div id="scale"></div>
-        <button data-dialog="records" class="under">View data</button>
-      </section>
-      <section id="time" aria-label="Select years">
-        <div class="heading">
-          <button id="allYears">All years</button>
-          <p id="hint">Select a month or dot to hold it. Drag across years to compare.</p>
-          <button id="reset">Reset</button>
+        <div id="story" hidden>
+          <p id="finding" aria-live="polite"></p>
+          <button id="locate">Show on chart</button>
+          <button id="next" aria-label="Next shared peak">→</button>
         </div>
-        <div id="years"></div>
-        <button id="covid" data-dialog="context">COVID-19 · 2020–22 ⓘ</button>
+        <div id="time">
+          <div id="years" aria-label="Select years"></div>
+          <button id="allYears">All years</button>
+          <button id="covid" data-dialog="context">COVID-19 · 2020–22 ⓘ</button>
+          <button data-dialog="records" id="recordsLink">View data</button>
+        </div>
       </section>
     </div>
     <noscript>Enable JavaScript to explore the calendar.</noscript>
   </main>
-  <footer>
-    <a href="https://www.who.int/tools/flunet/" target="_blank" rel="noopener">WHO FluNet ↗</a>
-    <span id="through"></span>
-    <a href="https://jonaswienberg.me/influenza-1" target="_blank" rel="noopener">Jonas Wienberg ↗</a>
-  </footer>
 
   <dialog id="context" aria-labelledby="pandemic">
     <form method="dialog"><h2 id="pandemic">Reading 2020–2022</h2><button>Close</button></form>
@@ -79,13 +66,14 @@
     <form method="dialog"><h2 id="read">How to read</h2><button>Close</button></form>
     <p>Start at the top and follow the dots clockwise. Each slice is a month, each full turn a year. The earliest year is closest to the center.</p>
     <h3>Follow a country</h3>
-    <p>Each color always occupies the same position in a slice. Select one or more countries to isolate them. Brighter dots mean higher values in the current view. An open circle means zero. A gap means no usable report.</p>
+    <p>Each color always occupies the same position in a slice. Select one or more countries to isolate them. Stronger colors show higher values. By default, each country’s busiest month sets its scale. An open circle means zero. A gap means no usable report.</p>
     <h3>Compare a month</h3>
     <p>Choose a month to trace it across years. Select a dot to see its date and value. Select the center or View data to compare exact figures and reporting coverage. Select again or press Escape to release the focus.</p>
     <h3>Explore time</h3>
-    <p>Choose one year or drag across a range. With a keyboard, select a year and Shift-click another or use Shift and the arrow keys. The dots stay in place as you filter.</p>
+    <p>Open Compare to switch views. Choose one year or drag across a range. With a keyboard, select a year and Shift-click another or use Shift and the arrow keys. The dots stay in place as you filter.</p>
     <h3>Read the gaps</h3>
     <p>Reporting varies by country and time. A peak here is the largest reported monthly count in a calendar year with at least eight reporting months. Ties count. An incomplete year can change as new reports arrive.</p>
+    <button class="under" data-dialog="about">About the project and data</button>
   </dialog>
   <dialog id="about" aria-labelledby="project">
     <form method="dialog"><h2 id="project">About Influenza</h2><button>Close</button></form>

@@ -1,10 +1,10 @@
 export const countries = [
-  ['JPN', 'Japan', '#ff5656'],
-  ['PRK', 'North Korea', '#36cfc9'],
-  ['DEU', 'Germany', '#ffec3d'],
-  ['ISL', 'Iceland', '#a881ff'],
-  ['ARE', 'United Arab Emirates', '#69c0ff'],
-  ['IRN', 'Iran', '#ff9c6e'],
+  ['JPN', 'Japan', '#ff383a'],
+  ['PRK', 'North Korea', '#00bcad'],
+  ['DEU', 'Germany', '#ffcf00'],
+  ['ISL', 'Iceland', '#8142ea'],
+  ['ARE', 'United Arab Emirates', '#148aff'],
+  ['IRN', 'Iran', '#ff792e'],
 ].map(([code, name, color]) => ({ code, name, color }))
 
 export const months = 'January February March April May June July August September October November December'.split(' ')

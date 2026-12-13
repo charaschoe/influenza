@@ -6,8 +6,8 @@ const number = n => n == null ? '—' : n.toLocaleString('en-US')
 const percent = n => n == null ? '—' : n > 0 && n < 0.001 ? '<0.1%' : (100 * n).toFixed(1) + '%'
 const label = p => months[p.month] + ' ' + p.year
 const descriptions = {
-  intensity: 'Brighter dots mean more detections relative to each country’s busiest month across all years.',
-  peaks: 'Bright dots mark each country’s highest monthly count that year. At least eight reported months are required.',
+  intensity: 'Deeper colors mean more detections relative to each country’s busiest month.',
+  peaks: 'Full-color dots mark each country’s highest monthly count that year. At least eight reported months are required.',
   shared: 'See where two or more countries had their annual peak in the same month. Each needs eight reported months.',
   positivity: 'The share of tested specimens positive for flu. Some countries report detections without test totals.',
 }
@@ -45,10 +45,36 @@ function start(data) {
     byMonth.get(point.key).push(point)
   }
 
-  $('#through').textContent = 'Through ' + label(points.at(-1))
   $('#source').textContent = 'WHO FluNet · Retrieved ' + new Date(data.retrieved + 'T12:00Z')
     .toLocaleDateString('en-GB', {dateStyle:'long', timeZone:'UTC'}) +
     '. Observations through ' + label(points.at(-1)) + '. Recent weeks may be incomplete.'
+
+  const workspace = $('#workspace')
+  const comparison = $('#comparison')
+  function setComparison(open) {
+    comparison.hidden = !open
+    $('#compare').setAttribute('aria-expanded', open)
+    workspace.classList.toggle('comparing', open)
+    if (open && matchMedia('(max-width: 760px)').matches) {
+      comparison.scrollIntoView({block: 'nearest'})
+    }
+  }
+
+  $('#enter').onclick = event => {
+    workspace.classList.toggle('instant', event.detail === 0)
+    workspace.classList.add('exploring')
+    $('#enter').hidden = true
+    if (!event.detail) monthButtons[0].focus({preventScroll: true})
+  }
+  $('#compare').onclick = () => setComparison(comparison.hidden)
+  $('#exit').onclick = event => {
+    setComparison(false)
+    workspace.classList.toggle('instant', event.detail === 0)
+    workspace.classList.remove('exploring')
+    $('#enter').hidden = false
+    $('#reset').click()
+    if (!event.detail) $('#enter').focus({preventScroll: true})
+  }
 
   function togglePin(target) {
     pin = pin === target || (target && !target.key && target.month === pin?.month) ? null : target
@@ -85,7 +111,7 @@ function start(data) {
   })
 
   const slices = months.map((_, month) => ({month}))
-  const wedge = shape('path', {fill:'#ffffff09', d:'M400 294 V48 A352 352 0 0 1 576 95.16 L453 308.2 A106 106 0 0 0 400 294'})
+  const wedge = shape('path', {fill:'#00000008', d:'M400 294 V48 A352 352 0 0 1 576 95.16 L453 308.2 A106 106 0 0 0 400 294'})
   const monthButtons = months.map((name, month) => {
     const [x,y] = polar(month * 30 + 15, 380)
     const b = button('#months', name)
@@ -134,7 +160,7 @@ function start(data) {
     return target
   }
   plot.onpointermove = event => {
-    if (dragging || event.pointerType === 'touch') return
+    if (!$('#enter').hidden || dragging || event.pointerType === 'touch') return
     const target = targetAt(event)
     if (pin && target?.month !== pin.month) {
       if (preview) { preview = null; render() }
@@ -182,7 +208,6 @@ function start(data) {
   window.addEventListener('pointerup', () => dragging = false)
   window.addEventListener('pointercancel', () => dragging = false)
   $('#allYears').onclick = () => { anchor = first; range(first,last) }
-  $('#allCountries').onclick = () => { selected.clear(); render() }
   $('#reset').onclick = () => {
     selected.clear()
     pin = null
@@ -203,8 +228,15 @@ function start(data) {
   }
   document.addEventListener('keydown', e => {
     if (e.key === 'Escape' && !$('dialog[open]')) {
-      pin = preview = null
-      render()
+      if (pin || preview) {
+        pin = preview = null
+        render()
+      } else if (!comparison.hidden) {
+        setComparison(false)
+        $('#compare').focus()
+      } else if ($('#enter').hidden) {
+        $('#exit').click()
+      }
     }
   })
 
@@ -263,9 +295,7 @@ function start(data) {
       previousMode = mode
       for (const b of $$('#modes button')) b.setAttribute('aria-pressed', b.dataset.mode === mode)
       $('#description').textContent = descriptions[mode]
-      $('#scale').innerHTML = binary ? '<span>Other</span><i style="opacity:.2"></i><i></i><span>Peak</span>' :
-        '<span>0%</span>' + [0.01,.05,.15,.35,.65,1].map(n =>
-          '<i style="opacity:' + brightness(n) + '"></i>').join('') + '<span>100%</span>'
+      $('#story').hidden = mode !== 'shared' || !events.length
     }
     let count = 0, peaks = 0
     for (const p of points) {
@@ -287,7 +317,7 @@ function start(data) {
       b.classList.toggle('emphasis', countries[i].code === focus?.code)
       b.querySelector('small').textContent = specific ? (group[i] ? format(group[i]) : '—') : ''
     })
-    $('#allCountries').disabled = !selected.size
+    $('#reset').hidden = !selected.size && !pin && mode === 'intensity' && low === first && high === last
     $('#allYears').disabled = low === first && high === last
     yearButtons.forEach((b,i) => {
       b.setAttribute('aria-pressed', years[i] >= low && years[i] <= high)
@@ -297,7 +327,7 @@ function start(data) {
       b.setAttribute('aria-pressed', pin?.month === i)
       b.classList.toggle('dim', !!focus && focus.month !== i)
     })
-    let title = span(), main = 'Inside → out', detail = ''
+    let title = span(), main = mode === 'intensity' ? '' : $('#modes [aria-pressed=true]').textContent, detail = ''
     if (focus?.code) {
       title = focus.name
       main = format(focus)
@@ -309,10 +339,11 @@ function start(data) {
     } else if (!count) {
       main = 'No reports'
     } else if (binary) {
-      main = peaks + (peaks === 1 ? ' peak' : ' peaks')
+      detail = peaks + (peaks === 1 ? ' peak' : ' peaks')
     }
     const compactTitle = title === 'United Arab Emirates' ? 'UAE' : title
-    $('#center').innerHTML = '<span>' + compactTitle + '</span><strong>' + main + '</strong><small>' + detail + '</small>'
+    $('#center').innerHTML = '<span>' + compactTitle + '</span>' +
+      (main ? '<strong>' + main + '</strong>' : '') + (detail ? '<small>' + detail + '</small>' : '')
     $('#center').classList.toggle('active', !!focus || !count)
     $('#center').setAttribute('aria-label', [title, main, detail, 'View data'].join(' '))
   }
