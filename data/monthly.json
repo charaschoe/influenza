@@ -1,0 +1,6296 @@
+{
+  "source": "https://xmart-api-public.who.int/FLUMART/VIW_FNT?$format=csv",
+  "retrieved": "2026-12-13",
+  "countries": {
+    "ARE": {
+      "2019-12": {
+        "detections": 11,
+        "weeks": 1,
+        "tested": 41,
+        "positive": 11,
+        "testWeeks": 1
+      },
+      "2020-01": {
+        "detections": 76,
+        "weeks": 4,
+        "tested": 421,
+        "positive": 76,
+        "testWeeks": 4
+      },
+      "2020-02": {
+        "detections": 78,
+        "weeks": 4,
+        "tested": 584,
+        "positive": 78,
+        "testWeeks": 4
+      },
+      "2020-03": {
+        "detections": 18,
+        "weeks": 5,
+        "tested": 245,
+        "positive": 18,
+        "testWeeks": 5
+      },
+      "2020-04": {
+        "detections": 0,
+        "weeks": 1,
+        "tested": 2,
+        "positive": 0,
+        "testWeeks": 1
+      },
+      "2020-05": {
+        "detections": 0,
+        "weeks": 2,
+        "tested": 15,
+        "positive": 0,
+        "testWeeks": 2
+      },
+      "2020-06": {
+        "detections": 0,
+        "weeks": 5,
+        "tested": 39,
+        "positive": 0,
+        "testWeeks": 5
+      },
+      "2020-07": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 36,
+        "positive": 0,
+        "testWeeks": 4
+      },
+      "2020-08": {
+        "detections": 0,
+        "weeks": 5,
+        "tested": 46,
+        "positive": 0,
+        "testWeeks": 5
+      },
+      "2020-09": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 61,
+        "positive": 0,
+        "testWeeks": 4
+      },
+      "2020-10": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 51,
+        "positive": 0,
+        "testWeeks": 4
+      },
+      "2020-11": {
+        "detections": 0,
+        "weeks": 5,
+        "tested": 91,
+        "positive": 0,
+        "testWeeks": 5
+      },
+      "2020-12": {
+        "detections": 1,
+        "weeks": 4,
+        "tested": 98,
+        "positive": 1,
+        "testWeeks": 4
+      },
+      "2021-01": {
+        "detections": 2,
+        "weeks": 4,
+        "tested": 88,
+        "positive": 2,
+        "testWeeks": 4
+      },
+      "2021-02": {
+        "detections": 2,
+        "weeks": 3,
+        "tested": 49,
+        "positive": 2,
+        "testWeeks": 3
+      },
+      "2021-03": {
+        "detections": 2,
+        "weeks": 5,
+        "tested": 126,
+        "positive": 2,
+        "testWeeks": 5
+      },
+      "2021-04": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 101,
+        "positive": 0,
+        "testWeeks": 4
+      },
+      "2021-05": {
+        "detections": 1,
+        "weeks": 5,
+        "tested": 101,
+        "positive": 1,
+        "testWeeks": 5
+      },
+      "2021-06": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 69,
+        "positive": 0,
+        "testWeeks": 4
+      },
+      "2021-07": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 90,
+        "positive": 0,
+        "testWeeks": 4
+      },
+      "2021-08": {
+        "detections": 0,
+        "weeks": 5,
+        "tested": 136,
+        "positive": 0,
+        "testWeeks": 5
+      },
+      "2021-09": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 122,
+        "positive": 0,
+        "testWeeks": 4
+      },
+      "2021-10": {
+        "detections": 4,
+        "weeks": 4,
+        "tested": 218,
+        "positive": 4,
+        "testWeeks": 4
+      },
+      "2021-11": {
+        "detections": 33,
+        "weeks": 5,
+        "tested": 379,
+        "positive": 33,
+        "testWeeks": 5
+      },
+      "2021-12": {
+        "detections": 26,
+        "weeks": 4,
+        "tested": 216,
+        "positive": 26,
+        "testWeeks": 4
+      },
+      "2022-01": {
+        "detections": 10,
+        "weeks": 5,
+        "tested": 177,
+        "positive": 10,
+        "testWeeks": 5
+      },
+      "2022-02": {
+        "detections": 13,
+        "weeks": 4,
+        "tested": 139,
+        "positive": 13,
+        "testWeeks": 4
+      },
+      "2022-03": {
+        "detections": 2,
+        "weeks": 4,
+        "tested": 139,
+        "positive": 2,
+        "testWeeks": 4
+      },
+      "2022-04": {
+        "detections": 3,
+        "weeks": 4,
+        "tested": 156,
+        "positive": 3,
+        "testWeeks": 4
+      },
+      "2022-05": {
+        "detections": 20,
+        "weeks": 5,
+        "tested": 159,
+        "positive": 20,
+        "testWeeks": 5
+      },
+      "2022-06": {
+        "detections": 39,
+        "weeks": 3,
+        "tested": 152,
+        "positive": 39,
+        "testWeeks": 3
+      },
+      "2022-07": {
+        "detections": 48,
+        "weeks": 4,
+        "tested": 327,
+        "positive": 48,
+        "testWeeks": 4
+      },
+      "2022-08": {
+        "detections": 45,
+        "weeks": 5,
+        "tested": 669,
+        "positive": 45,
+        "testWeeks": 5
+      },
+      "2022-09": {
+        "detections": 84,
+        "weeks": 4,
+        "tested": 1016,
+        "positive": 84,
+        "testWeeks": 4
+      },
+      "2022-10": {
+        "detections": 384,
+        "weeks": 5,
+        "tested": 1370,
+        "positive": 384,
+        "testWeeks": 5
+      },
+      "2022-11": {
+        "detections": 601,
+        "weeks": 4,
+        "tested": 2018,
+        "positive": 601,
+        "testWeeks": 4
+      },
+      "2022-12": {
+        "detections": 111,
+        "weeks": 4,
+        "tested": 847,
+        "positive": 111,
+        "testWeeks": 4
+      },
+      "2023-01": {
+        "detections": 97,
+        "weeks": 5,
+        "tested": 907,
+        "positive": 97,
+        "testWeeks": 5
+      },
+      "2023-02": {
+        "detections": 106,
+        "weeks": 3,
+        "tested": 1065,
+        "positive": 106,
+        "testWeeks": 3
+      },
+      "2023-03": {
+        "detections": 94,
+        "weeks": 4,
+        "tested": 1015,
+        "positive": 94,
+        "testWeeks": 4
+      },
+      "2023-04": {
+        "detections": 132,
+        "weeks": 4,
+        "tested": 2551,
+        "positive": 132,
+        "testWeeks": 4
+      },
+      "2023-05": {
+        "detections": 168,
+        "weeks": 5,
+        "tested": 4554,
+        "positive": 168,
+        "testWeeks": 5
+      },
+      "2023-06": {
+        "detections": 108,
+        "weeks": 4,
+        "tested": 2759,
+        "positive": 108,
+        "testWeeks": 4
+      },
+      "2023-07": {
+        "detections": 103,
+        "weeks": 5,
+        "tested": 2547,
+        "positive": 103,
+        "testWeeks": 5
+      },
+      "2023-08": {
+        "detections": 172,
+        "weeks": 4,
+        "tested": 2733,
+        "positive": 172,
+        "testWeeks": 4
+      },
+      "2023-09": {
+        "detections": 458,
+        "weeks": 4,
+        "tested": 4663,
+        "positive": 458,
+        "testWeeks": 4
+      },
+      "2023-10": {
+        "detections": 1122,
+        "weeks": 5,
+        "tested": 5140,
+        "positive": 1122,
+        "testWeeks": 5
+      },
+      "2023-11": {
+        "detections": 1443,
+        "weeks": 4,
+        "tested": 5234,
+        "positive": 1443,
+        "testWeeks": 4
+      },
+      "2023-12": {
+        "detections": 1116,
+        "weeks": 4,
+        "tested": 7141,
+        "positive": 1116,
+        "testWeeks": 4
+      },
+      "2024-01": {
+        "detections": 799,
+        "weeks": 5,
+        "tested": 8565,
+        "positive": 799,
+        "testWeeks": 5
+      },
+      "2024-02": {
+        "detections": 602,
+        "weeks": 4,
+        "tested": 5848,
+        "positive": 602,
+        "testWeeks": 4
+      },
+      "2024-03": {
+        "detections": 425,
+        "weeks": 4,
+        "tested": 5312,
+        "positive": 425,
+        "testWeeks": 4
+      },
+      "2024-04": {
+        "detections": 243,
+        "weeks": 5,
+        "tested": 5171,
+        "positive": 243,
+        "testWeeks": 5
+      },
+      "2024-05": {
+        "detections": 271,
+        "weeks": 4,
+        "tested": 5850,
+        "positive": 271,
+        "testWeeks": 4
+      },
+      "2024-06": {
+        "detections": 326,
+        "weeks": 4,
+        "tested": 4191,
+        "positive": 326,
+        "testWeeks": 4
+      },
+      "2024-07": {
+        "detections": 238,
+        "weeks": 5,
+        "tested": 3993,
+        "positive": 238,
+        "testWeeks": 5
+      },
+      "2024-08": {
+        "detections": 236,
+        "weeks": 4,
+        "tested": 3225,
+        "positive": 236,
+        "testWeeks": 4
+      },
+      "2024-09": {
+        "detections": 705,
+        "weeks": 5,
+        "tested": 6257,
+        "positive": 705,
+        "testWeeks": 5
+      },
+      "2024-10": {
+        "detections": 1058,
+        "weeks": 4,
+        "tested": 6038,
+        "positive": 1058,
+        "testWeeks": 4
+      },
+      "2024-11": {
+        "detections": 1471,
+        "weeks": 4,
+        "tested": 6532,
+        "positive": 1471,
+        "testWeeks": 4
+      },
+      "2024-12": {
+        "detections": 1204,
+        "weeks": 5,
+        "tested": 6011,
+        "positive": 1204,
+        "testWeeks": 5
+      },
+      "2025-01": {
+        "detections": 1221,
+        "weeks": 4,
+        "tested": 5831,
+        "positive": 1221,
+        "testWeeks": 4
+      },
+      "2025-02": {
+        "detections": 1440,
+        "weeks": 4,
+        "tested": 6074,
+        "positive": 1440,
+        "testWeeks": 4
+      },
+      "2025-03": {
+        "detections": 967,
+        "weeks": 5,
+        "tested": 6256,
+        "positive": 967,
+        "testWeeks": 5
+      },
+      "2025-04": {
+        "detections": 468,
+        "weeks": 4,
+        "tested": 5888,
+        "positive": 468,
+        "testWeeks": 4
+      },
+      "2025-05": {
+        "detections": 412,
+        "weeks": 4,
+        "tested": 6050,
+        "positive": 412,
+        "testWeeks": 4
+      },
+      "2025-06": {
+        "detections": 413,
+        "weeks": 5,
+        "tested": 4847,
+        "positive": 413,
+        "testWeeks": 5
+      },
+      "2025-07": {
+        "detections": 257,
+        "weeks": 4,
+        "tested": 3275,
+        "positive": 257,
+        "testWeeks": 4
+      },
+      "2025-08": {
+        "detections": 294,
+        "weeks": 4,
+        "tested": 3551,
+        "positive": 294,
+        "testWeeks": 4
+      },
+      "2025-09": {
+        "detections": 977,
+        "weeks": 5,
+        "tested": 6936,
+        "positive": 977,
+        "testWeeks": 5
+      },
+      "2025-10": {
+        "detections": 2358,
+        "weeks": 4,
+        "tested": 7190,
+        "positive": 2358,
+        "testWeeks": 4
+      },
+      "2025-11": {
+        "detections": 1784,
+        "weeks": 4,
+        "tested": 6934,
+        "positive": 1784,
+        "testWeeks": 4
+      },
+      "2025-12": {
+        "detections": 668,
+        "weeks": 5,
+        "tested": 5778,
+        "positive": 668,
+        "testWeeks": 5
+      },
+      "2026-01": {
+        "detections": 550,
+        "weeks": 4,
+        "tested": 4839,
+        "positive": 550,
+        "testWeeks": 4
+      },
+      "2026-02": {
+        "detections": 576,
+        "weeks": 4,
+        "tested": 4420,
+        "positive": 576,
+        "testWeeks": 4
+      },
+      "2026-03": {
+        "detections": 260,
+        "weeks": 5,
+        "tested": 3089,
+        "positive": 260,
+        "testWeeks": 5
+      },
+      "2026-04": {
+        "detections": 147,
+        "weeks": 4,
+        "tested": 2653,
+        "positive": 147,
+        "testWeeks": 4
+      },
+      "2026-05": {
+        "detections": 184,
+        "weeks": 4,
+        "tested": 3267,
+        "positive": 184,
+        "testWeeks": 4
+      },
+      "2026-06": {
+        "detections": 301,
+        "weeks": 5,
+        "tested": 4191,
+        "positive": 301,
+        "testWeeks": 5
+      },
+      "2026-07": {
+        "detections": 216,
+        "weeks": 4,
+        "tested": 2455,
+        "positive": 216,
+        "testWeeks": 4
+      },
+      "2026-08": {
+        "detections": 718,
+        "weeks": 5,
+        "tested": 4208,
+        "positive": 718,
+        "testWeeks": 5
+      },
+      "2026-09": {
+        "detections": 1741,
+        "weeks": 4,
+        "tested": 5903,
+        "positive": 1741,
+        "testWeeks": 4
+      },
+      "2026-10": {
+        "detections": 1857,
+        "weeks": 4,
+        "tested": 6218,
+        "positive": 1857,
+        "testWeeks": 4
+      },
+      "2026-11": {
+        "detections": 858,
+        "weeks": 4,
+        "tested": 5084,
+        "positive": 858,
+        "testWeeks": 4
+      }
+    },
+    "DEU": {
+      "2009-01": {
+        "detections": 939,
+        "weeks": 4,
+        "tested": 1458,
+        "positive": 939,
+        "testWeeks": 4
+      },
+      "2009-02": {
+        "detections": 471,
+        "weeks": 4,
+        "tested": 922,
+        "positive": 471,
+        "testWeeks": 4
+      },
+      "2009-03": {
+        "detections": 121,
+        "weeks": 5,
+        "tested": 279,
+        "positive": 121,
+        "testWeeks": 5
+      },
+      "2009-04": {
+        "detections": 21,
+        "weeks": 4,
+        "tested": 49,
+        "positive": 21,
+        "testWeeks": 4
+      },
+      "2009-05": {
+        "detections": 26,
+        "weeks": 4,
+        "tested": 66,
+        "positive": 26,
+        "testWeeks": 4
+      },
+      "2009-06": {
+        "detections": 229,
+        "weeks": 5,
+        "tested": 31,
+        "positive": 20,
+        "testWeeks": 1
+      },
+      "2009-07": {
+        "detections": 294,
+        "weeks": 4
+      },
+      "2009-08": {
+        "detections": 70,
+        "weeks": 5,
+        "tested": 299,
+        "positive": 70,
+        "testWeeks": 5
+      },
+      "2009-09": {
+        "detections": 21,
+        "weeks": 4,
+        "tested": 192,
+        "positive": 21,
+        "testWeeks": 4
+      },
+      "2009-10": {
+        "detections": 128,
+        "weeks": 4,
+        "tested": 353,
+        "positive": 128,
+        "testWeeks": 4
+      },
+      "2009-11": {
+        "detections": 816,
+        "weeks": 5,
+        "tested": 1419,
+        "positive": 816,
+        "testWeeks": 5
+      },
+      "2009-12": {
+        "detections": 208,
+        "weeks": 3,
+        "tested": 340,
+        "positive": 208,
+        "testWeeks": 3
+      },
+      "2010-01": {
+        "detections": 68,
+        "weeks": 3,
+        "tested": 161,
+        "positive": 68,
+        "testWeeks": 3
+      },
+      "2010-03": {
+        "detections": 18,
+        "weeks": 5,
+        "tested": 105,
+        "positive": 18,
+        "testWeeks": 5
+      },
+      "2010-04": {
+        "detections": 1,
+        "weeks": 4,
+        "tested": 29,
+        "positive": 1,
+        "testWeeks": 4
+      },
+      "2010-05": {
+        "detections": 1,
+        "weeks": 5,
+        "tested": 28,
+        "positive": 1,
+        "testWeeks": 5
+      },
+      "2010-06": {
+        "detections": 1,
+        "weeks": 4,
+        "tested": 24,
+        "positive": 1,
+        "testWeeks": 3
+      },
+      "2010-07": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 9,
+        "positive": 0,
+        "testWeeks": 4
+      },
+      "2010-08": {
+        "detections": 0,
+        "weeks": 5,
+        "tested": 13,
+        "positive": 0,
+        "testWeeks": 5
+      },
+      "2010-09": {
+        "detections": 2,
+        "weeks": 4,
+        "tested": 45,
+        "positive": 2,
+        "testWeeks": 4
+      },
+      "2010-10": {
+        "detections": 5,
+        "weeks": 4,
+        "tested": 52,
+        "positive": 5,
+        "testWeeks": 4
+      },
+      "2010-11": {
+        "detections": 6,
+        "weeks": 5,
+        "tested": 138,
+        "positive": 6,
+        "testWeeks": 5
+      },
+      "2010-12": {
+        "detections": 87,
+        "weeks": 4,
+        "tested": 120,
+        "positive": 43,
+        "testWeeks": 3
+      },
+      "2011-01": {
+        "detections": 834,
+        "weeks": 5,
+        "tested": 1073,
+        "positive": 834,
+        "testWeeks": 5
+      },
+      "2011-02": {
+        "detections": 621,
+        "weeks": 4,
+        "tested": 903,
+        "positive": 621,
+        "testWeeks": 4
+      },
+      "2011-03": {
+        "detections": 274,
+        "weeks": 4,
+        "tested": 402,
+        "positive": 274,
+        "testWeeks": 4
+      },
+      "2011-04": {
+        "detections": 25,
+        "weeks": 4,
+        "tested": 73,
+        "positive": 25,
+        "testWeeks": 4
+      },
+      "2011-05": {
+        "detections": 0,
+        "weeks": 5,
+        "tested": 22,
+        "positive": 0,
+        "testWeeks": 5
+      },
+      "2011-06": {
+        "detections": 1,
+        "weeks": 4,
+        "tested": 16,
+        "positive": 1,
+        "testWeeks": 4
+      },
+      "2011-07": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 7,
+        "positive": 0,
+        "testWeeks": 2
+      },
+      "2011-08": {
+        "detections": 1,
+        "weeks": 4,
+        "tested": 3,
+        "positive": 1,
+        "testWeeks": 3
+      },
+      "2011-09": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 39,
+        "positive": 0,
+        "testWeeks": 4
+      },
+      "2011-10": {
+        "detections": 1,
+        "weeks": 5,
+        "tested": 63,
+        "positive": 1,
+        "testWeeks": 5
+      },
+      "2011-11": {
+        "detections": 3,
+        "weeks": 4,
+        "tested": 109,
+        "positive": 3,
+        "testWeeks": 4
+      },
+      "2011-12": {
+        "detections": 11,
+        "weeks": 4,
+        "tested": 218,
+        "positive": 11,
+        "testWeeks": 4
+      },
+      "2012-01": {
+        "detections": 77,
+        "weeks": 5,
+        "tested": 270,
+        "positive": 77,
+        "testWeeks": 5
+      },
+      "2012-02": {
+        "detections": 216,
+        "weeks": 4,
+        "tested": 430,
+        "positive": 216,
+        "testWeeks": 4
+      },
+      "2012-03": {
+        "detections": 243,
+        "weeks": 4,
+        "tested": 422,
+        "positive": 243,
+        "testWeeks": 4
+      },
+      "2012-04": {
+        "detections": 80,
+        "weeks": 5,
+        "tested": 158,
+        "positive": 80,
+        "testWeeks": 5
+      },
+      "2012-05": {
+        "detections": 4,
+        "weeks": 4,
+        "tested": 32,
+        "positive": 4,
+        "testWeeks": 4
+      },
+      "2012-06": {
+        "detections": 1,
+        "weeks": 4,
+        "tested": 18,
+        "positive": 1,
+        "testWeeks": 4
+      },
+      "2012-07": {
+        "detections": 0,
+        "weeks": 5,
+        "tested": 17,
+        "positive": 0,
+        "testWeeks": 5
+      },
+      "2012-08": {
+        "detections": 2,
+        "weeks": 4,
+        "tested": 9,
+        "positive": 2,
+        "testWeeks": 4
+      },
+      "2012-09": {
+        "detections": 2,
+        "weeks": 4,
+        "tested": 18,
+        "positive": 2,
+        "testWeeks": 4
+      },
+      "2012-10": {
+        "detections": 3,
+        "weeks": 5,
+        "tested": 122,
+        "positive": 3,
+        "testWeeks": 5
+      },
+      "2012-11": {
+        "detections": 13,
+        "weeks": 4,
+        "tested": 269,
+        "positive": 13,
+        "testWeeks": 4
+      },
+      "2012-12": {
+        "detections": 100,
+        "weeks": 5,
+        "tested": 362,
+        "positive": 100,
+        "testWeeks": 5
+      },
+      "2013-01": {
+        "detections": 548,
+        "weeks": 4,
+        "tested": 913,
+        "positive": 548,
+        "testWeeks": 4
+      },
+      "2013-02": {
+        "detections": 719,
+        "weeks": 4,
+        "tested": 1177,
+        "positive": 719,
+        "testWeeks": 4
+      },
+      "2013-03": {
+        "detections": 390,
+        "weeks": 4,
+        "tested": 738,
+        "positive": 390,
+        "testWeeks": 4
+      },
+      "2013-04": {
+        "detections": 95,
+        "weeks": 5,
+        "tested": 267,
+        "positive": 95,
+        "testWeeks": 5
+      },
+      "2013-05": {
+        "detections": 2,
+        "weeks": 4,
+        "tested": 36,
+        "positive": 2,
+        "testWeeks": 4
+      },
+      "2013-06": {
+        "detections": 1,
+        "weeks": 4,
+        "tested": 30,
+        "positive": 1,
+        "testWeeks": 4
+      },
+      "2013-07": {
+        "detections": 0,
+        "weeks": 5,
+        "tested": 19,
+        "positive": 0,
+        "testWeeks": 4
+      },
+      "2013-08": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 11,
+        "positive": 0,
+        "testWeeks": 3
+      },
+      "2013-09": {
+        "detections": 0,
+        "weeks": 5,
+        "tested": 39,
+        "positive": 0,
+        "testWeeks": 5
+      },
+      "2013-10": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 161,
+        "positive": 0,
+        "testWeeks": 4
+      },
+      "2013-11": {
+        "detections": 2,
+        "weeks": 4,
+        "tested": 226,
+        "positive": 2,
+        "testWeeks": 4
+      },
+      "2013-12": {
+        "detections": 5,
+        "weeks": 5,
+        "tested": 238,
+        "positive": 5,
+        "testWeeks": 5
+      },
+      "2014-01": {
+        "detections": 29,
+        "weeks": 4,
+        "tested": 343,
+        "positive": 29,
+        "testWeeks": 4
+      },
+      "2014-02": {
+        "detections": 78,
+        "weeks": 4,
+        "tested": 510,
+        "positive": 78,
+        "testWeeks": 4
+      },
+      "2014-03": {
+        "detections": 108,
+        "weeks": 5,
+        "tested": 495,
+        "positive": 108,
+        "testWeeks": 5
+      },
+      "2014-04": {
+        "detections": 16,
+        "weeks": 4,
+        "tested": 133,
+        "positive": 16,
+        "testWeeks": 4
+      },
+      "2014-05": {
+        "detections": 4,
+        "weeks": 4,
+        "tested": 82,
+        "positive": 4,
+        "testWeeks": 4
+      },
+      "2014-06": {
+        "detections": 0,
+        "weeks": 5,
+        "tested": 74,
+        "positive": 0,
+        "testWeeks": 5
+      },
+      "2014-07": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 33,
+        "positive": 0,
+        "testWeeks": 4
+      },
+      "2014-08": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 25,
+        "positive": 0,
+        "testWeeks": 4
+      },
+      "2014-09": {
+        "detections": 1,
+        "weeks": 5,
+        "tested": 100,
+        "positive": 1,
+        "testWeeks": 5
+      },
+      "2014-10": {
+        "detections": 5,
+        "weeks": 4,
+        "tested": 221,
+        "positive": 5,
+        "testWeeks": 4
+      },
+      "2014-11": {
+        "detections": 6,
+        "weeks": 4,
+        "tested": 334,
+        "positive": 6,
+        "testWeeks": 4
+      },
+      "2014-12": {
+        "detections": 39,
+        "weeks": 5,
+        "tested": 427,
+        "positive": 39,
+        "testWeeks": 5
+      },
+      "2015-01": {
+        "detections": 309,
+        "weeks": 4,
+        "tested": 677,
+        "positive": 309,
+        "testWeeks": 4
+      },
+      "2015-02": {
+        "detections": 675,
+        "weeks": 4,
+        "tested": 1086,
+        "positive": 675,
+        "testWeeks": 4
+      },
+      "2015-03": {
+        "detections": 388,
+        "weeks": 5,
+        "tested": 796,
+        "positive": 388,
+        "testWeeks": 5
+      },
+      "2015-04": {
+        "detections": 41,
+        "weeks": 4,
+        "tested": 142,
+        "positive": 41,
+        "testWeeks": 4
+      },
+      "2015-05": {
+        "detections": 2,
+        "weeks": 4,
+        "tested": 49,
+        "positive": 2,
+        "testWeeks": 4
+      },
+      "2015-06": {
+        "detections": 2,
+        "weeks": 5,
+        "tested": 70,
+        "positive": 2,
+        "testWeeks": 5
+      },
+      "2015-07": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 47,
+        "positive": 0,
+        "testWeeks": 4
+      },
+      "2015-08": {
+        "detections": 0,
+        "weeks": 5,
+        "tested": 47,
+        "positive": 0,
+        "testWeeks": 5
+      },
+      "2015-09": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 132,
+        "positive": 0,
+        "testWeeks": 4
+      },
+      "2015-10": {
+        "detections": 3,
+        "weeks": 4,
+        "tested": 244,
+        "positive": 3,
+        "testWeeks": 4
+      },
+      "2015-11": {
+        "detections": 11,
+        "weeks": 5,
+        "tested": 433,
+        "positive": 11,
+        "testWeeks": 5
+      },
+      "2015-12": {
+        "detections": 19,
+        "weeks": 4,
+        "tested": 256,
+        "positive": 19,
+        "testWeeks": 4
+      },
+      "2016-01": {
+        "detections": 135,
+        "weeks": 4,
+        "tested": 500,
+        "positive": 135,
+        "testWeeks": 4
+      },
+      "2016-02": {
+        "detections": 524,
+        "weeks": 5,
+        "tested": 1127,
+        "positive": 524,
+        "testWeeks": 5
+      },
+      "2016-03": {
+        "detections": 449,
+        "weeks": 4,
+        "tested": 832,
+        "positive": 449,
+        "testWeeks": 4
+      },
+      "2016-04": {
+        "detections": 105,
+        "weeks": 4,
+        "tested": 334,
+        "positive": 105,
+        "testWeeks": 4
+      },
+      "2016-05": {
+        "detections": 10,
+        "weeks": 5,
+        "tested": 118,
+        "positive": 10,
+        "testWeeks": 5
+      },
+      "2016-06": {
+        "detections": 1,
+        "weeks": 4,
+        "tested": 55,
+        "positive": 1,
+        "testWeeks": 4
+      },
+      "2016-07": {
+        "detections": 1,
+        "weeks": 4,
+        "tested": 59,
+        "positive": 1,
+        "testWeeks": 4
+      },
+      "2016-08": {
+        "detections": 1,
+        "weeks": 5,
+        "tested": 66,
+        "positive": 1,
+        "testWeeks": 5
+      },
+      "2016-09": {
+        "detections": 1,
+        "weeks": 4,
+        "tested": 71,
+        "positive": 1,
+        "testWeeks": 4
+      },
+      "2016-10": {
+        "detections": 1,
+        "weeks": 5,
+        "tested": 365,
+        "positive": 1,
+        "testWeeks": 5
+      },
+      "2016-11": {
+        "detections": 19,
+        "weeks": 4,
+        "tested": 518,
+        "positive": 19,
+        "testWeeks": 4
+      },
+      "2016-12": {
+        "detections": 95,
+        "weeks": 4,
+        "tested": 534,
+        "positive": 95,
+        "testWeeks": 4
+      },
+      "2017-01": {
+        "detections": 643,
+        "weeks": 5,
+        "tested": 1300,
+        "positive": 643,
+        "testWeeks": 5
+      },
+      "2017-02": {
+        "detections": 537,
+        "weeks": 4,
+        "tested": 1144,
+        "positive": 537,
+        "testWeeks": 4
+      },
+      "2017-03": {
+        "detections": 88,
+        "weeks": 4,
+        "tested": 503,
+        "positive": 88,
+        "testWeeks": 4
+      },
+      "2017-04": {
+        "detections": 12,
+        "weeks": 4,
+        "tested": 198,
+        "positive": 12,
+        "testWeeks": 4
+      },
+      "2017-05": {
+        "detections": 4,
+        "weeks": 5,
+        "tested": 213,
+        "positive": 4,
+        "testWeeks": 5
+      },
+      "2017-06": {
+        "detections": 1,
+        "weeks": 4,
+        "tested": 118,
+        "positive": 1,
+        "testWeeks": 4
+      },
+      "2017-07": {
+        "detections": 1,
+        "weeks": 5,
+        "tested": 142,
+        "positive": 1,
+        "testWeeks": 5
+      },
+      "2017-08": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 109,
+        "positive": 0,
+        "testWeeks": 4
+      },
+      "2017-09": {
+        "detections": 0,
+        "weeks": 3,
+        "tested": 147,
+        "positive": 0,
+        "testWeeks": 3
+      },
+      "2017-10": {
+        "detections": 8,
+        "weeks": 5,
+        "tested": 414,
+        "positive": 8,
+        "testWeeks": 5
+      },
+      "2017-11": {
+        "detections": 17,
+        "weeks": 4,
+        "tested": 496,
+        "positive": 17,
+        "testWeeks": 4
+      },
+      "2017-12": {
+        "detections": 51,
+        "weeks": 4,
+        "tested": 420,
+        "positive": 51,
+        "testWeeks": 4
+      },
+      "2018-01": {
+        "detections": 573,
+        "weeks": 5,
+        "tested": 1299,
+        "positive": 573,
+        "testWeeks": 5
+      },
+      "2018-02": {
+        "detections": 931,
+        "weeks": 4,
+        "tested": 1569,
+        "positive": 931,
+        "testWeeks": 4
+      },
+      "2018-03": {
+        "detections": 614,
+        "weeks": 4,
+        "tested": 1063,
+        "positive": 614,
+        "testWeeks": 4
+      },
+      "2018-04": {
+        "detections": 48,
+        "weeks": 5,
+        "tested": 339,
+        "positive": 48,
+        "testWeeks": 5
+      },
+      "2018-05": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 91,
+        "positive": 0,
+        "testWeeks": 4
+      },
+      "2018-06": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 164,
+        "positive": 0,
+        "testWeeks": 4
+      },
+      "2018-07": {
+        "detections": 0,
+        "weeks": 5,
+        "tested": 99,
+        "positive": 0,
+        "testWeeks": 5
+      },
+      "2018-08": {
+        "detections": 1,
+        "weeks": 4,
+        "tested": 78,
+        "positive": 1,
+        "testWeeks": 4
+      },
+      "2018-09": {
+        "detections": 0,
+        "weeks": 3,
+        "tested": 90,
+        "positive": 0,
+        "testWeeks": 3
+      },
+      "2018-10": {
+        "detections": 1,
+        "weeks": 5,
+        "tested": 253,
+        "positive": 1,
+        "testWeeks": 5
+      },
+      "2018-11": {
+        "detections": 9,
+        "weeks": 4,
+        "tested": 438,
+        "positive": 9,
+        "testWeeks": 4
+      },
+      "2018-12": {
+        "detections": 21,
+        "weeks": 5,
+        "tested": 432,
+        "positive": 21,
+        "testWeeks": 5
+      },
+      "2019-01": {
+        "detections": 216,
+        "weeks": 4,
+        "tested": 707,
+        "positive": 216,
+        "testWeeks": 4
+      },
+      "2019-02": {
+        "detections": 516,
+        "weeks": 4,
+        "tested": 992,
+        "positive": 516,
+        "testWeeks": 4
+      },
+      "2019-03": {
+        "detections": 274,
+        "weeks": 4,
+        "tested": 636,
+        "positive": 274,
+        "testWeeks": 4
+      },
+      "2019-04": {
+        "detections": 56,
+        "weeks": 5,
+        "tested": 284,
+        "positive": 56,
+        "testWeeks": 5
+      },
+      "2019-05": {
+        "detections": 3,
+        "weeks": 4,
+        "tested": 99,
+        "positive": 3,
+        "testWeeks": 4
+      },
+      "2019-06": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 99,
+        "positive": 0,
+        "testWeeks": 4
+      },
+      "2019-07": {
+        "detections": 2,
+        "weeks": 5,
+        "tested": 106,
+        "positive": 2,
+        "testWeeks": 5
+      },
+      "2019-08": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 62,
+        "positive": 0,
+        "testWeeks": 4
+      },
+      "2019-09": {
+        "detections": 1,
+        "weeks": 4,
+        "tested": 123,
+        "positive": 1,
+        "testWeeks": 4
+      },
+      "2019-10": {
+        "detections": 5,
+        "weeks": 4,
+        "tested": 263,
+        "positive": 5,
+        "testWeeks": 4
+      },
+      "2019-11": {
+        "detections": 8,
+        "weeks": 4,
+        "tested": 389,
+        "positive": 8,
+        "testWeeks": 4
+      },
+      "2019-12": {
+        "detections": 30,
+        "weeks": 5,
+        "tested": 362,
+        "positive": 30,
+        "testWeeks": 5
+      },
+      "2020-01": {
+        "detections": 271,
+        "weeks": 4,
+        "tested": 689,
+        "positive": 271,
+        "testWeeks": 4
+      },
+      "2020-02": {
+        "detections": 361,
+        "weeks": 4,
+        "tested": 856,
+        "positive": 361,
+        "testWeeks": 4
+      },
+      "2020-03": {
+        "detections": 239,
+        "weeks": 5,
+        "tested": 950,
+        "positive": 239,
+        "testWeeks": 5
+      },
+      "2020-04": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 192,
+        "positive": 0,
+        "testWeeks": 4
+      },
+      "2020-05": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 214,
+        "positive": 0,
+        "testWeeks": 4
+      },
+      "2020-06": {
+        "detections": 0,
+        "weeks": 5,
+        "tested": 212,
+        "positive": 0,
+        "testWeeks": 5
+      },
+      "2020-07": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 162,
+        "positive": 0,
+        "testWeeks": 4
+      },
+      "2020-08": {
+        "detections": 0,
+        "weeks": 5,
+        "tested": 176,
+        "positive": 0,
+        "testWeeks": 5
+      },
+      "2020-09": {
+        "detections": 2,
+        "weeks": 4,
+        "tested": 181,
+        "positive": 2,
+        "testWeeks": 4
+      },
+      "2020-10": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 179,
+        "positive": 0,
+        "testWeeks": 4
+      },
+      "2020-11": {
+        "detections": 0,
+        "weeks": 5,
+        "tested": 546,
+        "positive": 0,
+        "testWeeks": 5
+      },
+      "2020-12": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 547,
+        "positive": 0,
+        "testWeeks": 4
+      },
+      "2021-01": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 608,
+        "positive": 0,
+        "testWeeks": 4
+      },
+      "2021-02": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 640,
+        "positive": 0,
+        "testWeeks": 4
+      },
+      "2021-03": {
+        "detections": 0,
+        "weeks": 5,
+        "tested": 1150,
+        "positive": 0,
+        "testWeeks": 5
+      },
+      "2021-04": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 627,
+        "positive": 0,
+        "testWeeks": 4
+      },
+      "2021-05": {
+        "detections": 0,
+        "weeks": 5,
+        "tested": 525,
+        "positive": 0,
+        "testWeeks": 5
+      },
+      "2021-06": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 492,
+        "positive": 0,
+        "testWeeks": 4
+      },
+      "2021-07": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 490,
+        "positive": 0,
+        "testWeeks": 4
+      },
+      "2021-08": {
+        "detections": 0,
+        "weeks": 5,
+        "tested": 540,
+        "positive": 0,
+        "testWeeks": 5
+      },
+      "2021-09": {
+        "detections": 1,
+        "weeks": 4,
+        "tested": 756,
+        "positive": 1,
+        "testWeeks": 4
+      },
+      "2021-10": {
+        "detections": 2,
+        "weeks": 4,
+        "tested": 853,
+        "positive": 2,
+        "testWeeks": 4
+      },
+      "2021-11": {
+        "detections": 4,
+        "weeks": 5,
+        "tested": 1127,
+        "positive": 4,
+        "testWeeks": 5
+      },
+      "2021-12": {
+        "detections": 7,
+        "weeks": 4,
+        "tested": 536,
+        "positive": 7,
+        "testWeeks": 4
+      },
+      "2022-01": {
+        "detections": 24,
+        "weeks": 5,
+        "tested": 731,
+        "positive": 24,
+        "testWeeks": 5
+      },
+      "2022-02": {
+        "detections": 13,
+        "weeks": 4,
+        "tested": 572,
+        "positive": 13,
+        "testWeeks": 4
+      },
+      "2022-03": {
+        "detections": 33,
+        "weeks": 4,
+        "tested": 553,
+        "positive": 33,
+        "testWeeks": 4
+      },
+      "2022-04": {
+        "detections": 64,
+        "weeks": 4,
+        "tested": 438,
+        "positive": 64,
+        "testWeeks": 4
+      },
+      "2022-05": {
+        "detections": 99,
+        "weeks": 5,
+        "tested": 607,
+        "positive": 99,
+        "testWeeks": 5
+      },
+      "2022-06": {
+        "detections": 26,
+        "weeks": 4,
+        "tested": 367,
+        "positive": 26,
+        "testWeeks": 4
+      },
+      "2022-07": {
+        "detections": 10,
+        "weeks": 4,
+        "tested": 355,
+        "positive": 10,
+        "testWeeks": 4
+      },
+      "2022-08": {
+        "detections": 13,
+        "weeks": 5,
+        "tested": 307,
+        "positive": 13,
+        "testWeeks": 5
+      },
+      "2022-09": {
+        "detections": 15,
+        "weeks": 4,
+        "tested": 408,
+        "positive": 15,
+        "testWeeks": 4
+      },
+      "2022-10": {
+        "detections": 100,
+        "weeks": 5,
+        "tested": 629,
+        "positive": 100,
+        "testWeeks": 5
+      },
+      "2022-11": {
+        "detections": 438,
+        "weeks": 4,
+        "tested": 1180,
+        "positive": 438,
+        "testWeeks": 4
+      },
+      "2022-12": {
+        "detections": 530,
+        "weeks": 4,
+        "tested": 962,
+        "positive": 530,
+        "testWeeks": 4
+      },
+      "2023-01": {
+        "detections": 94,
+        "weeks": 5,
+        "tested": 778,
+        "positive": 94,
+        "testWeeks": 5
+      },
+      "2023-02": {
+        "detections": 103,
+        "weeks": 4,
+        "tested": 649,
+        "positive": 103,
+        "testWeeks": 4
+      },
+      "2023-03": {
+        "detections": 160,
+        "weeks": 4,
+        "tested": 638,
+        "positive": 160,
+        "testWeeks": 4
+      },
+      "2023-04": {
+        "detections": 53,
+        "weeks": 4,
+        "tested": 349,
+        "positive": 53,
+        "testWeeks": 4
+      },
+      "2023-05": {
+        "detections": 24,
+        "weeks": 5,
+        "tested": 369,
+        "positive": 24,
+        "testWeeks": 5
+      },
+      "2023-06": {
+        "detections": 2,
+        "weeks": 4,
+        "tested": 213,
+        "positive": 2,
+        "testWeeks": 4
+      },
+      "2023-07": {
+        "detections": 0,
+        "weeks": 5,
+        "tested": 241,
+        "positive": 0,
+        "testWeeks": 5
+      },
+      "2023-08": {
+        "detections": 3,
+        "weeks": 4,
+        "tested": 270,
+        "positive": 3,
+        "testWeeks": 4
+      },
+      "2023-09": {
+        "detections": 3,
+        "weeks": 4,
+        "tested": 609,
+        "positive": 3,
+        "testWeeks": 4
+      },
+      "2023-10": {
+        "detections": 9,
+        "weeks": 5,
+        "tested": 877,
+        "positive": 9,
+        "testWeeks": 5
+      },
+      "2023-11": {
+        "detections": 19,
+        "weeks": 4,
+        "tested": 1150,
+        "positive": 19,
+        "testWeeks": 4
+      },
+      "2023-12": {
+        "detections": 144,
+        "weeks": 4,
+        "tested": 974,
+        "positive": 144,
+        "testWeeks": 4
+      },
+      "2024-01": {
+        "detections": 605,
+        "weeks": 5,
+        "tested": 1408,
+        "positive": 605,
+        "testWeeks": 5
+      },
+      "2024-02": {
+        "detections": 413,
+        "weeks": 4,
+        "tested": 1069,
+        "positive": 413,
+        "testWeeks": 4
+      },
+      "2024-03": {
+        "detections": 123,
+        "weeks": 4,
+        "tested": 650,
+        "positive": 123,
+        "testWeeks": 4
+      },
+      "2024-04": {
+        "detections": 41,
+        "weeks": 5,
+        "tested": 555,
+        "positive": 41,
+        "testWeeks": 5
+      },
+      "2024-05": {
+        "detections": 8,
+        "weeks": 4,
+        "tested": 313,
+        "positive": 8,
+        "testWeeks": 4
+      },
+      "2024-06": {
+        "detections": 4,
+        "weeks": 4,
+        "tested": 381,
+        "positive": 4,
+        "testWeeks": 4
+      },
+      "2024-07": {
+        "detections": 1,
+        "weeks": 5,
+        "tested": 477,
+        "positive": 1,
+        "testWeeks": 5
+      },
+      "2024-08": {
+        "detections": 1,
+        "weeks": 4,
+        "tested": 294,
+        "positive": 1,
+        "testWeeks": 4
+      },
+      "2024-09": {
+        "detections": 3,
+        "weeks": 5,
+        "tested": 454,
+        "positive": 3,
+        "testWeeks": 5
+      },
+      "2024-10": {
+        "detections": 3,
+        "weeks": 4,
+        "tested": 634,
+        "positive": 3,
+        "testWeeks": 4
+      },
+      "2024-11": {
+        "detections": 10,
+        "weeks": 4,
+        "tested": 596,
+        "positive": 10,
+        "testWeeks": 4
+      },
+      "2024-12": {
+        "detections": 74,
+        "weeks": 5,
+        "tested": 666,
+        "positive": 74,
+        "testWeeks": 5
+      },
+      "2025-01": {
+        "detections": 486,
+        "weeks": 4,
+        "tested": 981,
+        "positive": 486,
+        "testWeeks": 4
+      },
+      "2025-02": {
+        "detections": 608,
+        "weeks": 4,
+        "tested": 1117,
+        "positive": 608,
+        "testWeeks": 4
+      },
+      "2025-03": {
+        "detections": 327,
+        "weeks": 5,
+        "tested": 876,
+        "positive": 327,
+        "testWeeks": 5
+      },
+      "2025-04": {
+        "detections": 25,
+        "weeks": 4,
+        "tested": 291,
+        "positive": 25,
+        "testWeeks": 4
+      },
+      "2025-05": {
+        "detections": 6,
+        "weeks": 4,
+        "tested": 227,
+        "positive": 6,
+        "testWeeks": 4
+      },
+      "2025-06": {
+        "detections": 1,
+        "weeks": 5,
+        "tested": 249,
+        "positive": 1,
+        "testWeeks": 5
+      },
+      "2025-07": {
+        "detections": 1,
+        "weeks": 4,
+        "tested": 158,
+        "positive": 1,
+        "testWeeks": 4
+      },
+      "2025-08": {
+        "detections": 2,
+        "weeks": 4,
+        "tested": 142,
+        "positive": 2,
+        "testWeeks": 4
+      },
+      "2025-09": {
+        "detections": 1,
+        "weeks": 5,
+        "tested": 342,
+        "positive": 1,
+        "testWeeks": 5
+      },
+      "2025-10": {
+        "detections": 5,
+        "weeks": 4,
+        "tested": 403,
+        "positive": 5,
+        "testWeeks": 4
+      },
+      "2025-11": {
+        "detections": 31,
+        "weeks": 4,
+        "tested": 522,
+        "positive": 31,
+        "testWeeks": 4
+      },
+      "2025-12": {
+        "detections": 218,
+        "weeks": 5,
+        "tested": 669,
+        "positive": 218,
+        "testWeeks": 5
+      },
+      "2026-01": {
+        "detections": 332,
+        "weeks": 4,
+        "tested": 616,
+        "positive": 332,
+        "testWeeks": 4
+      },
+      "2026-02": {
+        "detections": 234,
+        "weeks": 4,
+        "tested": 565,
+        "positive": 234,
+        "testWeeks": 4
+      },
+      "2026-03": {
+        "detections": 50,
+        "weeks": 5,
+        "tested": 488,
+        "positive": 50,
+        "testWeeks": 5
+      },
+      "2026-04": {
+        "detections": 4,
+        "weeks": 4,
+        "tested": 228,
+        "positive": 4,
+        "testWeeks": 4
+      },
+      "2026-05": {
+        "detections": 3,
+        "weeks": 4,
+        "tested": 217,
+        "positive": 3,
+        "testWeeks": 4
+      },
+      "2026-06": {
+        "detections": 0,
+        "weeks": 5,
+        "tested": 204,
+        "positive": 0,
+        "testWeeks": 5
+      },
+      "2026-07": {
+        "detections": 1,
+        "weeks": 4,
+        "tested": 142,
+        "positive": 1,
+        "testWeeks": 4
+      },
+      "2026-08": {
+        "detections": 1,
+        "weeks": 5,
+        "tested": 148,
+        "positive": 1,
+        "testWeeks": 5
+      },
+      "2026-09": {
+        "detections": 7,
+        "weeks": 4,
+        "tested": 317,
+        "positive": 7,
+        "testWeeks": 4
+      },
+      "2026-10": {
+        "detections": 15,
+        "weeks": 4,
+        "tested": 478,
+        "positive": 15,
+        "testWeeks": 4
+      },
+      "2026-11": {
+        "detections": 73,
+        "weeks": 5,
+        "tested": 826,
+        "positive": 73,
+        "testWeeks": 5
+      }
+    },
+    "IRN": {
+      "2009-01": {
+        "detections": 22,
+        "weeks": 4
+      },
+      "2009-02": {
+        "detections": 6,
+        "weeks": 4
+      },
+      "2009-03": {
+        "detections": 0,
+        "weeks": 5
+      },
+      "2009-04": {
+        "detections": 0,
+        "weeks": 4
+      },
+      "2009-05": {
+        "detections": 3,
+        "weeks": 4
+      },
+      "2009-06": {
+        "detections": 12,
+        "weeks": 5,
+        "tested": 27,
+        "positive": 3,
+        "testWeeks": 1
+      },
+      "2009-07": {
+        "detections": 248,
+        "weeks": 4,
+        "tested": 852,
+        "positive": 248,
+        "testWeeks": 4
+      },
+      "2009-08": {
+        "detections": 300,
+        "weeks": 4,
+        "tested": 2258,
+        "positive": 300,
+        "testWeeks": 4
+      },
+      "2009-09": {
+        "detections": 110,
+        "weeks": 4,
+        "tested": 1131,
+        "positive": 110,
+        "testWeeks": 4
+      },
+      "2009-10": {
+        "detections": 1720,
+        "weeks": 4,
+        "tested": 6047,
+        "positive": 1720,
+        "testWeeks": 4
+      },
+      "2009-11": {
+        "detections": 2018,
+        "weeks": 5,
+        "tested": 10815,
+        "positive": 2018,
+        "testWeeks": 5
+      },
+      "2009-12": {
+        "detections": 256,
+        "weeks": 3,
+        "tested": 2095,
+        "positive": 256,
+        "testWeeks": 3
+      },
+      "2010-01": {
+        "detections": 77,
+        "weeks": 4,
+        "tested": 3631,
+        "positive": 77,
+        "testWeeks": 4
+      },
+      "2010-02": {
+        "detections": 45,
+        "weeks": 4,
+        "tested": 928,
+        "positive": 45,
+        "testWeeks": 4
+      },
+      "2010-03": {
+        "detections": 54,
+        "weeks": 5,
+        "tested": 485,
+        "positive": 54,
+        "testWeeks": 5
+      },
+      "2010-04": {
+        "detections": 47,
+        "weeks": 4,
+        "tested": 313,
+        "positive": 47,
+        "testWeeks": 4
+      },
+      "2010-05": {
+        "detections": 24,
+        "weeks": 5,
+        "tested": 205,
+        "positive": 24,
+        "testWeeks": 5
+      },
+      "2010-06": {
+        "detections": 6,
+        "weeks": 4,
+        "tested": 57,
+        "positive": 6,
+        "testWeeks": 4
+      },
+      "2010-07": {
+        "detections": 2,
+        "weeks": 4,
+        "tested": 53,
+        "positive": 2,
+        "testWeeks": 4
+      },
+      "2010-08": {
+        "detections": 2,
+        "weeks": 5,
+        "tested": 72,
+        "positive": 2,
+        "testWeeks": 5
+      },
+      "2010-09": {
+        "detections": 1,
+        "weeks": 4,
+        "tested": 82,
+        "positive": 1,
+        "testWeeks": 4
+      },
+      "2010-10": {
+        "detections": 2,
+        "weeks": 4,
+        "tested": 72,
+        "positive": 2,
+        "testWeeks": 4
+      },
+      "2010-11": {
+        "detections": 7,
+        "weeks": 5,
+        "tested": 149,
+        "positive": 7,
+        "testWeeks": 5
+      },
+      "2010-12": {
+        "detections": 300,
+        "weeks": 4,
+        "tested": 1015,
+        "positive": 300,
+        "testWeeks": 4
+      },
+      "2011-01": {
+        "detections": 1071,
+        "weeks": 5,
+        "tested": 3891,
+        "positive": 1071,
+        "testWeeks": 5
+      },
+      "2011-02": {
+        "detections": 272,
+        "weeks": 4,
+        "tested": 1831,
+        "positive": 272,
+        "testWeeks": 4
+      },
+      "2011-03": {
+        "detections": 96,
+        "weeks": 4,
+        "tested": 921,
+        "positive": 96,
+        "testWeeks": 4
+      },
+      "2011-04": {
+        "detections": 41,
+        "weeks": 4,
+        "tested": 474,
+        "positive": 41,
+        "testWeeks": 4
+      },
+      "2011-05": {
+        "detections": 15,
+        "weeks": 5,
+        "tested": 336,
+        "positive": 15,
+        "testWeeks": 5
+      },
+      "2011-06": {
+        "detections": 2,
+        "weeks": 4,
+        "tested": 112,
+        "positive": 2,
+        "testWeeks": 4
+      },
+      "2011-07": {
+        "detections": 4,
+        "weeks": 4,
+        "tested": 103,
+        "positive": 4,
+        "testWeeks": 4
+      },
+      "2011-08": {
+        "detections": 0,
+        "weeks": 5,
+        "tested": 162,
+        "positive": 0,
+        "testWeeks": 5
+      },
+      "2011-09": {
+        "detections": 2,
+        "weeks": 4,
+        "tested": 155,
+        "positive": 2,
+        "testWeeks": 4
+      },
+      "2011-10": {
+        "detections": 8,
+        "weeks": 5,
+        "tested": 322,
+        "positive": 8,
+        "testWeeks": 5
+      },
+      "2011-11": {
+        "detections": 83,
+        "weeks": 4,
+        "tested": 484,
+        "positive": 83,
+        "testWeeks": 4
+      },
+      "2011-12": {
+        "detections": 408,
+        "weeks": 4,
+        "tested": 1264,
+        "positive": 408,
+        "testWeeks": 4
+      },
+      "2012-01": {
+        "detections": 360,
+        "weeks": 5,
+        "tested": 1389,
+        "positive": 360,
+        "testWeeks": 5
+      },
+      "2012-02": {
+        "detections": 51,
+        "weeks": 4,
+        "tested": 517,
+        "positive": 51,
+        "testWeeks": 4
+      },
+      "2012-03": {
+        "detections": 18,
+        "weeks": 4,
+        "tested": 257,
+        "positive": 18,
+        "testWeeks": 4
+      },
+      "2012-04": {
+        "detections": 22,
+        "weeks": 5,
+        "tested": 274,
+        "positive": 22,
+        "testWeeks": 5
+      },
+      "2012-05": {
+        "detections": 15,
+        "weeks": 4,
+        "tested": 242,
+        "positive": 15,
+        "testWeeks": 4
+      },
+      "2012-06": {
+        "detections": 2,
+        "weeks": 4,
+        "tested": 96,
+        "positive": 2,
+        "testWeeks": 4
+      },
+      "2012-07": {
+        "detections": 1,
+        "weeks": 5,
+        "tested": 120,
+        "positive": 1,
+        "testWeeks": 5
+      },
+      "2012-08": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 64,
+        "positive": 0,
+        "testWeeks": 4
+      },
+      "2012-09": {
+        "detections": 1,
+        "weeks": 4,
+        "tested": 164,
+        "positive": 1,
+        "testWeeks": 4
+      },
+      "2012-10": {
+        "detections": 0,
+        "weeks": 5,
+        "tested": 264,
+        "positive": 0,
+        "testWeeks": 5
+      },
+      "2012-11": {
+        "detections": 10,
+        "weeks": 4,
+        "tested": 284,
+        "positive": 10,
+        "testWeeks": 4
+      },
+      "2012-12": {
+        "detections": 155,
+        "weeks": 5,
+        "tested": 877,
+        "positive": 155,
+        "testWeeks": 5
+      },
+      "2013-01": {
+        "detections": 70,
+        "weeks": 4,
+        "tested": 2002,
+        "positive": 70,
+        "testWeeks": 4
+      },
+      "2013-02": {
+        "detections": 78,
+        "weeks": 4,
+        "tested": 2028,
+        "positive": 78,
+        "testWeeks": 4
+      },
+      "2013-03": {
+        "detections": 23,
+        "weeks": 4,
+        "tested": 757,
+        "positive": 23,
+        "testWeeks": 4
+      },
+      "2013-04": {
+        "detections": 21,
+        "weeks": 5,
+        "tested": 288,
+        "positive": 21,
+        "testWeeks": 5
+      },
+      "2013-05": {
+        "detections": 4,
+        "weeks": 4,
+        "tested": 148,
+        "positive": 4,
+        "testWeeks": 4
+      },
+      "2013-06": {
+        "detections": 3,
+        "weeks": 4,
+        "tested": 106,
+        "positive": 3,
+        "testWeeks": 4
+      },
+      "2013-07": {
+        "detections": 6,
+        "weeks": 5,
+        "tested": 100,
+        "positive": 6,
+        "testWeeks": 5
+      },
+      "2013-08": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 61,
+        "positive": 0,
+        "testWeeks": 4
+      },
+      "2013-09": {
+        "detections": 1,
+        "weeks": 5,
+        "tested": 115,
+        "positive": 1,
+        "testWeeks": 5
+      },
+      "2013-10": {
+        "detections": 9,
+        "weeks": 4,
+        "tested": 443,
+        "positive": 9,
+        "testWeeks": 4
+      },
+      "2013-11": {
+        "detections": 44,
+        "weeks": 4,
+        "tested": 924,
+        "positive": 44,
+        "testWeeks": 4
+      },
+      "2013-12": {
+        "detections": 135,
+        "weeks": 5,
+        "tested": 1504,
+        "positive": 135,
+        "testWeeks": 5
+      },
+      "2014-01": {
+        "detections": 170,
+        "weeks": 4,
+        "tested": 1491,
+        "positive": 170,
+        "testWeeks": 4
+      },
+      "2014-02": {
+        "detections": 78,
+        "weeks": 4,
+        "tested": 795,
+        "positive": 78,
+        "testWeeks": 4
+      },
+      "2014-03": {
+        "detections": 60,
+        "weeks": 5,
+        "tested": 513,
+        "positive": 60,
+        "testWeeks": 5
+      },
+      "2014-04": {
+        "detections": 52,
+        "weeks": 4,
+        "tested": 406,
+        "positive": 52,
+        "testWeeks": 4
+      },
+      "2014-05": {
+        "detections": 91,
+        "weeks": 4,
+        "tested": 605,
+        "positive": 91,
+        "testWeeks": 4
+      },
+      "2014-06": {
+        "detections": 122,
+        "weeks": 5,
+        "tested": 776,
+        "positive": 122,
+        "testWeeks": 5
+      },
+      "2014-07": {
+        "detections": 20,
+        "weeks": 4,
+        "tested": 211,
+        "positive": 20,
+        "testWeeks": 4
+      },
+      "2014-08": {
+        "detections": 2,
+        "weeks": 4,
+        "tested": 108,
+        "positive": 2,
+        "testWeeks": 4
+      },
+      "2014-09": {
+        "detections": 3,
+        "weeks": 5,
+        "tested": 155,
+        "positive": 3,
+        "testWeeks": 5
+      },
+      "2014-10": {
+        "detections": 5,
+        "weeks": 4,
+        "tested": 396,
+        "positive": 5,
+        "testWeeks": 4
+      },
+      "2014-11": {
+        "detections": 2,
+        "weeks": 4,
+        "tested": 338,
+        "positive": 2,
+        "testWeeks": 4
+      },
+      "2014-12": {
+        "detections": 56,
+        "weeks": 5,
+        "tested": 535,
+        "positive": 56,
+        "testWeeks": 5
+      },
+      "2015-01": {
+        "detections": 251,
+        "weeks": 4,
+        "tested": 944,
+        "positive": 251,
+        "testWeeks": 4
+      },
+      "2015-02": {
+        "detections": 438,
+        "weeks": 4,
+        "tested": 1735,
+        "positive": 438,
+        "testWeeks": 4
+      },
+      "2015-03": {
+        "detections": 307,
+        "weeks": 5,
+        "tested": 1911,
+        "positive": 307,
+        "testWeeks": 5
+      },
+      "2015-04": {
+        "detections": 89,
+        "weeks": 4,
+        "tested": 674,
+        "positive": 89,
+        "testWeeks": 4
+      },
+      "2015-05": {
+        "detections": 36,
+        "weeks": 4,
+        "tested": 371,
+        "positive": 36,
+        "testWeeks": 4
+      },
+      "2015-06": {
+        "detections": 8,
+        "weeks": 5,
+        "tested": 218,
+        "positive": 8,
+        "testWeeks": 5
+      },
+      "2015-07": {
+        "detections": 1,
+        "weeks": 4,
+        "tested": 111,
+        "positive": 1,
+        "testWeeks": 4
+      },
+      "2015-08": {
+        "detections": 2,
+        "weeks": 5,
+        "tested": 160,
+        "positive": 2,
+        "testWeeks": 5
+      },
+      "2015-09": {
+        "detections": 8,
+        "weeks": 4,
+        "tested": 237,
+        "positive": 8,
+        "testWeeks": 4
+      },
+      "2015-10": {
+        "detections": 55,
+        "weeks": 4,
+        "tested": 1701,
+        "positive": 55,
+        "testWeeks": 4
+      },
+      "2015-11": {
+        "detections": 132,
+        "weeks": 5,
+        "tested": 899,
+        "positive": 132,
+        "testWeeks": 5
+      },
+      "2015-12": {
+        "detections": 2098,
+        "weeks": 4,
+        "tested": 8055,
+        "positive": 2098,
+        "testWeeks": 4
+      },
+      "2016-01": {
+        "detections": 567,
+        "weeks": 4,
+        "tested": 3284,
+        "positive": 567,
+        "testWeeks": 4
+      },
+      "2016-02": {
+        "detections": 235,
+        "weeks": 5,
+        "tested": 1500,
+        "positive": 235,
+        "testWeeks": 5
+      },
+      "2016-03": {
+        "detections": 49,
+        "weeks": 4,
+        "tested": 416,
+        "positive": 49,
+        "testWeeks": 4
+      },
+      "2016-04": {
+        "detections": 28,
+        "weeks": 4,
+        "tested": 228,
+        "positive": 28,
+        "testWeeks": 4
+      },
+      "2016-05": {
+        "detections": 5,
+        "weeks": 5,
+        "tested": 158,
+        "positive": 5,
+        "testWeeks": 5
+      },
+      "2016-06": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 90,
+        "positive": 0,
+        "testWeeks": 4
+      },
+      "2016-07": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 63,
+        "positive": 0,
+        "testWeeks": 4
+      },
+      "2016-08": {
+        "detections": 0,
+        "weeks": 5,
+        "tested": 82,
+        "positive": 0,
+        "testWeeks": 5
+      },
+      "2016-09": {
+        "detections": 1,
+        "weeks": 4,
+        "tested": 101,
+        "positive": 1,
+        "testWeeks": 4
+      },
+      "2016-10": {
+        "detections": 18,
+        "weeks": 5,
+        "tested": 462,
+        "positive": 18,
+        "testWeeks": 5
+      },
+      "2016-11": {
+        "detections": 199,
+        "weeks": 4,
+        "tested": 1052,
+        "positive": 199,
+        "testWeeks": 4
+      },
+      "2016-12": {
+        "detections": 395,
+        "weeks": 4,
+        "tested": 1975,
+        "positive": 395,
+        "testWeeks": 4
+      },
+      "2017-01": {
+        "detections": 87,
+        "weeks": 5,
+        "tested": 1247,
+        "positive": 87,
+        "testWeeks": 5
+      },
+      "2017-02": {
+        "detections": 45,
+        "weeks": 4,
+        "tested": 697,
+        "positive": 45,
+        "testWeeks": 4
+      },
+      "2017-03": {
+        "detections": 65,
+        "weeks": 4,
+        "tested": 358,
+        "positive": 65,
+        "testWeeks": 4
+      },
+      "2017-04": {
+        "detections": 49,
+        "weeks": 4,
+        "tested": 451,
+        "positive": 49,
+        "testWeeks": 4
+      },
+      "2017-05": {
+        "detections": 19,
+        "weeks": 5,
+        "tested": 349,
+        "positive": 19,
+        "testWeeks": 5
+      },
+      "2017-06": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 137,
+        "positive": 0,
+        "testWeeks": 4
+      },
+      "2017-07": {
+        "detections": 3,
+        "weeks": 5,
+        "tested": 101,
+        "positive": 3,
+        "testWeeks": 5
+      },
+      "2017-08": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 87,
+        "positive": 0,
+        "testWeeks": 4
+      },
+      "2017-09": {
+        "detections": 24,
+        "weeks": 4,
+        "tested": 310,
+        "positive": 24,
+        "testWeeks": 4
+      },
+      "2017-10": {
+        "detections": 17,
+        "weeks": 5,
+        "tested": 579,
+        "positive": 17,
+        "testWeeks": 5
+      },
+      "2017-11": {
+        "detections": 49,
+        "weeks": 4,
+        "tested": 839,
+        "positive": 49,
+        "testWeeks": 4
+      },
+      "2017-12": {
+        "detections": 269,
+        "weeks": 4,
+        "tested": 1580,
+        "positive": 269,
+        "testWeeks": 4
+      },
+      "2018-01": {
+        "detections": 466,
+        "weeks": 5,
+        "tested": 3378,
+        "positive": 466,
+        "testWeeks": 5
+      },
+      "2018-02": {
+        "detections": 131,
+        "weeks": 4,
+        "tested": 1567,
+        "positive": 131,
+        "testWeeks": 4
+      },
+      "2018-03": {
+        "detections": 27,
+        "weeks": 4,
+        "tested": 472,
+        "positive": 27,
+        "testWeeks": 4
+      },
+      "2018-04": {
+        "detections": 9,
+        "weeks": 5,
+        "tested": 450,
+        "positive": 9,
+        "testWeeks": 5
+      },
+      "2018-05": {
+        "detections": 3,
+        "weeks": 4,
+        "tested": 229,
+        "positive": 3,
+        "testWeeks": 4
+      },
+      "2018-06": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 132,
+        "positive": 0,
+        "testWeeks": 4
+      },
+      "2018-07": {
+        "detections": 0,
+        "weeks": 5,
+        "tested": 122,
+        "positive": 0,
+        "testWeeks": 5
+      },
+      "2018-08": {
+        "detections": 3,
+        "weeks": 4,
+        "tested": 107,
+        "positive": 3,
+        "testWeeks": 4
+      },
+      "2018-09": {
+        "detections": 12,
+        "weeks": 4,
+        "tested": 268,
+        "positive": 12,
+        "testWeeks": 4
+      },
+      "2018-10": {
+        "detections": 5,
+        "weeks": 5,
+        "tested": 490,
+        "positive": 5,
+        "testWeeks": 5
+      },
+      "2018-11": {
+        "detections": 110,
+        "weeks": 4,
+        "tested": 1242,
+        "positive": 110,
+        "testWeeks": 4
+      },
+      "2018-12": {
+        "detections": 983,
+        "weeks": 5,
+        "tested": 3672,
+        "positive": 983,
+        "testWeeks": 5
+      },
+      "2019-01": {
+        "detections": 1148,
+        "weeks": 4,
+        "tested": 4389,
+        "positive": 1148,
+        "testWeeks": 4
+      },
+      "2019-02": {
+        "detections": 205,
+        "weeks": 4,
+        "tested": 1705,
+        "positive": 205,
+        "testWeeks": 4
+      },
+      "2019-03": {
+        "detections": 62,
+        "weeks": 4,
+        "tested": 627,
+        "positive": 62,
+        "testWeeks": 4
+      },
+      "2019-04": {
+        "detections": 8,
+        "weeks": 5,
+        "tested": 435,
+        "positive": 8,
+        "testWeeks": 5
+      },
+      "2019-05": {
+        "detections": 3,
+        "weeks": 4,
+        "tested": 318,
+        "positive": 3,
+        "testWeeks": 4
+      },
+      "2019-06": {
+        "detections": 3,
+        "weeks": 4,
+        "tested": 240,
+        "positive": 3,
+        "testWeeks": 4
+      },
+      "2019-07": {
+        "detections": 0,
+        "weeks": 5,
+        "tested": 224,
+        "positive": 0,
+        "testWeeks": 5
+      },
+      "2019-08": {
+        "detections": 22,
+        "weeks": 4,
+        "tested": 229,
+        "positive": 22,
+        "testWeeks": 4
+      },
+      "2019-09": {
+        "detections": 41,
+        "weeks": 5,
+        "tested": 730,
+        "positive": 41,
+        "testWeeks": 5
+      },
+      "2019-10": {
+        "detections": 607,
+        "weeks": 4,
+        "tested": 2685,
+        "positive": 607,
+        "testWeeks": 4
+      },
+      "2019-11": {
+        "detections": 2777,
+        "weeks": 4,
+        "tested": 7971,
+        "positive": 2777,
+        "testWeeks": 4
+      },
+      "2019-12": {
+        "detections": 2193,
+        "weeks": 5,
+        "tested": 6750,
+        "positive": 2193,
+        "testWeeks": 5
+      },
+      "2020-01": {
+        "detections": 202,
+        "weeks": 4,
+        "tested": 1094,
+        "positive": 202,
+        "testWeeks": 4
+      },
+      "2020-02": {
+        "detections": 410,
+        "weeks": 4,
+        "tested": 2537,
+        "positive": 410,
+        "testWeeks": 4
+      },
+      "2020-03": {
+        "detections": 88,
+        "weeks": 5,
+        "tested": 595,
+        "positive": 88,
+        "testWeeks": 5
+      },
+      "2020-04": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 3,
+        "positive": 0,
+        "testWeeks": 2
+      },
+      "2020-05": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 9,
+        "positive": 0,
+        "testWeeks": 3
+      },
+      "2020-06": {
+        "detections": 0,
+        "weeks": 5,
+        "tested": 11,
+        "positive": 0,
+        "testWeeks": 4
+      },
+      "2020-07": {
+        "detections": 1,
+        "weeks": 4,
+        "tested": 10,
+        "positive": 1,
+        "testWeeks": 4
+      },
+      "2020-08": {
+        "detections": 0,
+        "weeks": 5,
+        "tested": 5,
+        "positive": 0,
+        "testWeeks": 2
+      },
+      "2020-09": {
+        "detections": 5,
+        "weeks": 4,
+        "tested": 62,
+        "positive": 5,
+        "testWeeks": 4
+      },
+      "2020-10": {
+        "detections": 1,
+        "weeks": 4,
+        "tested": 177,
+        "positive": 1,
+        "testWeeks": 4
+      },
+      "2020-11": {
+        "detections": 0,
+        "weeks": 5,
+        "tested": 447,
+        "positive": 0,
+        "testWeeks": 5
+      },
+      "2020-12": {
+        "detections": 4,
+        "weeks": 4,
+        "tested": 305,
+        "positive": 4,
+        "testWeeks": 4
+      },
+      "2021-01": {
+        "detections": 3,
+        "weeks": 4,
+        "tested": 452,
+        "positive": 3,
+        "testWeeks": 4
+      },
+      "2021-02": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 403,
+        "positive": 0,
+        "testWeeks": 4
+      },
+      "2021-03": {
+        "detections": 0,
+        "weeks": 5,
+        "tested": 190,
+        "positive": 0,
+        "testWeeks": 5
+      },
+      "2021-04": {
+        "detections": 1,
+        "weeks": 4,
+        "tested": 37,
+        "positive": 1,
+        "testWeeks": 4
+      },
+      "2021-05": {
+        "detections": 0,
+        "weeks": 5,
+        "tested": 39,
+        "positive": 0,
+        "testWeeks": 5
+      },
+      "2021-06": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 15,
+        "positive": 0,
+        "testWeeks": 3
+      },
+      "2021-07": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 1,
+        "positive": 0,
+        "testWeeks": 1
+      },
+      "2021-08": {
+        "detections": 0,
+        "weeks": 5,
+        "tested": 19,
+        "positive": 0,
+        "testWeeks": 3
+      },
+      "2021-09": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 99,
+        "positive": 0,
+        "testWeeks": 3
+      },
+      "2021-10": {
+        "detections": 27,
+        "weeks": 4,
+        "tested": 507,
+        "positive": 27,
+        "testWeeks": 4
+      },
+      "2021-11": {
+        "detections": 910,
+        "weeks": 5,
+        "tested": 7073,
+        "positive": 910,
+        "testWeeks": 5
+      },
+      "2021-12": {
+        "detections": 1957,
+        "weeks": 4,
+        "tested": 8755,
+        "positive": 1957,
+        "testWeeks": 4
+      },
+      "2022-01": {
+        "detections": 1862,
+        "weeks": 5,
+        "tested": 15146,
+        "positive": 1862,
+        "testWeeks": 5
+      },
+      "2022-02": {
+        "detections": 138,
+        "weeks": 4,
+        "tested": 6870,
+        "positive": 138,
+        "testWeeks": 4
+      },
+      "2022-03": {
+        "detections": 28,
+        "weeks": 4,
+        "tested": 2021,
+        "positive": 28,
+        "testWeeks": 4
+      },
+      "2022-04": {
+        "detections": 13,
+        "weeks": 4,
+        "tested": 1155,
+        "positive": 13,
+        "testWeeks": 4
+      },
+      "2022-05": {
+        "detections": 7,
+        "weeks": 5,
+        "tested": 671,
+        "positive": 7,
+        "testWeeks": 5
+      },
+      "2022-06": {
+        "detections": 3,
+        "weeks": 4,
+        "tested": 406,
+        "positive": 3,
+        "testWeeks": 4
+      },
+      "2022-07": {
+        "detections": 18,
+        "weeks": 4,
+        "tested": 1165,
+        "positive": 18,
+        "testWeeks": 4
+      },
+      "2022-08": {
+        "detections": 3,
+        "weeks": 5,
+        "tested": 1389,
+        "positive": 3,
+        "testWeeks": 5
+      },
+      "2022-09": {
+        "detections": 98,
+        "weeks": 4,
+        "tested": 1375,
+        "positive": 98,
+        "testWeeks": 4
+      },
+      "2022-10": {
+        "detections": 5985,
+        "weeks": 5,
+        "tested": 15541,
+        "positive": 5985,
+        "testWeeks": 5
+      },
+      "2022-11": {
+        "detections": 3494,
+        "weeks": 4,
+        "tested": 16650,
+        "positive": 3494,
+        "testWeeks": 4
+      },
+      "2022-12": {
+        "detections": 754,
+        "weeks": 4,
+        "tested": 13102,
+        "positive": 754,
+        "testWeeks": 4
+      },
+      "2023-01": {
+        "detections": 725,
+        "weeks": 5,
+        "tested": 14847,
+        "positive": 725,
+        "testWeeks": 5
+      },
+      "2023-02": {
+        "detections": 492,
+        "weeks": 4,
+        "tested": 9397,
+        "positive": 492,
+        "testWeeks": 4
+      },
+      "2023-03": {
+        "detections": 508,
+        "weeks": 4,
+        "tested": 10454,
+        "positive": 508,
+        "testWeeks": 4
+      },
+      "2023-04": {
+        "detections": 337,
+        "weeks": 4,
+        "tested": 8612,
+        "positive": 337,
+        "testWeeks": 4
+      },
+      "2023-05": {
+        "detections": 300,
+        "weeks": 5,
+        "tested": 6067,
+        "positive": 300,
+        "testWeeks": 5
+      },
+      "2023-06": {
+        "detections": 90,
+        "weeks": 4,
+        "tested": 3035,
+        "positive": 90,
+        "testWeeks": 4
+      },
+      "2023-07": {
+        "detections": 413,
+        "weeks": 5,
+        "tested": 5091,
+        "positive": 413,
+        "testWeeks": 5
+      },
+      "2023-08": {
+        "detections": 181,
+        "weeks": 4,
+        "tested": 3226,
+        "positive": 181,
+        "testWeeks": 4
+      },
+      "2023-09": {
+        "detections": 1446,
+        "weeks": 4,
+        "tested": 8093,
+        "positive": 1446,
+        "testWeeks": 4
+      },
+      "2023-10": {
+        "detections": 6471,
+        "weeks": 5,
+        "tested": 21729,
+        "positive": 6471,
+        "testWeeks": 5
+      },
+      "2023-11": {
+        "detections": 3623,
+        "weeks": 4,
+        "tested": 15083,
+        "positive": 3623,
+        "testWeeks": 4
+      },
+      "2023-12": {
+        "detections": 2213,
+        "weeks": 4,
+        "tested": 13425,
+        "positive": 2213,
+        "testWeeks": 4
+      },
+      "2024-01": {
+        "detections": 2525,
+        "weeks": 5,
+        "tested": 17877,
+        "positive": 2525,
+        "testWeeks": 5
+      },
+      "2024-02": {
+        "detections": 1454,
+        "weeks": 4,
+        "tested": 12298,
+        "positive": 1454,
+        "testWeeks": 4
+      },
+      "2024-03": {
+        "detections": 926,
+        "weeks": 4,
+        "tested": 10106,
+        "positive": 926,
+        "testWeeks": 4
+      },
+      "2024-04": {
+        "detections": 381,
+        "weeks": 5,
+        "tested": 11829,
+        "positive": 381,
+        "testWeeks": 5
+      },
+      "2024-05": {
+        "detections": 140,
+        "weeks": 4,
+        "tested": 7963,
+        "positive": 140,
+        "testWeeks": 4
+      },
+      "2024-06": {
+        "detections": 36,
+        "weeks": 4,
+        "tested": 4914,
+        "positive": 36,
+        "testWeeks": 4
+      },
+      "2024-07": {
+        "detections": 146,
+        "weeks": 5,
+        "tested": 6024,
+        "positive": 146,
+        "testWeeks": 5
+      },
+      "2024-08": {
+        "detections": 18,
+        "weeks": 4,
+        "tested": 4818,
+        "positive": 18,
+        "testWeeks": 4
+      },
+      "2024-09": {
+        "detections": 107,
+        "weeks": 5,
+        "tested": 6175,
+        "positive": 107,
+        "testWeeks": 5
+      },
+      "2024-10": {
+        "detections": 342,
+        "weeks": 4,
+        "tested": 6622,
+        "positive": 342,
+        "testWeeks": 4
+      },
+      "2024-11": {
+        "detections": 1506,
+        "weeks": 4,
+        "tested": 9190,
+        "positive": 1506,
+        "testWeeks": 4
+      },
+      "2024-12": {
+        "detections": 4367,
+        "weeks": 5,
+        "tested": 19996,
+        "positive": 4367,
+        "testWeeks": 5
+      },
+      "2025-01": {
+        "detections": 2096,
+        "weeks": 4,
+        "tested": 14845,
+        "positive": 2096,
+        "testWeeks": 4
+      },
+      "2025-02": {
+        "detections": 828,
+        "weeks": 4,
+        "tested": 9989,
+        "positive": 828,
+        "testWeeks": 4
+      },
+      "2025-03": {
+        "detections": 863,
+        "weeks": 5,
+        "tested": 8711,
+        "positive": 863,
+        "testWeeks": 5
+      },
+      "2025-04": {
+        "detections": 586,
+        "weeks": 4,
+        "tested": 7584,
+        "positive": 586,
+        "testWeeks": 4
+      },
+      "2025-05": {
+        "detections": 446,
+        "weeks": 4,
+        "tested": 8482,
+        "positive": 446,
+        "testWeeks": 4
+      },
+      "2025-06": {
+        "detections": 177,
+        "weeks": 5,
+        "tested": 7771,
+        "positive": 177,
+        "testWeeks": 5
+      },
+      "2025-07": {
+        "detections": 72,
+        "weeks": 4,
+        "tested": 5971,
+        "positive": 72,
+        "testWeeks": 4
+      },
+      "2025-08": {
+        "detections": 17,
+        "weeks": 4,
+        "tested": 6523,
+        "positive": 17,
+        "testWeeks": 4
+      },
+      "2025-09": {
+        "detections": 44,
+        "weeks": 5,
+        "tested": 7609,
+        "positive": 44,
+        "testWeeks": 5
+      },
+      "2025-10": {
+        "detections": 217,
+        "weeks": 4,
+        "tested": 7007,
+        "positive": 217,
+        "testWeeks": 4
+      },
+      "2025-11": {
+        "detections": 1842,
+        "weeks": 4,
+        "tested": 8243,
+        "positive": 1842,
+        "testWeeks": 4
+      },
+      "2025-12": {
+        "detections": 6405,
+        "weeks": 5,
+        "tested": 22603,
+        "positive": 6405,
+        "testWeeks": 5
+      },
+      "2026-01": {
+        "detections": 1291,
+        "weeks": 4,
+        "tested": 11038,
+        "positive": 1291,
+        "testWeeks": 4
+      },
+      "2026-02": {
+        "detections": 393,
+        "weeks": 4,
+        "tested": 8672,
+        "positive": 393,
+        "testWeeks": 4
+      },
+      "2026-03": {
+        "detections": 348,
+        "weeks": 5,
+        "tested": 6093,
+        "positive": 348,
+        "testWeeks": 5
+      },
+      "2026-04": {
+        "detections": 270,
+        "weeks": 4,
+        "tested": 5604,
+        "positive": 270,
+        "testWeeks": 4
+      },
+      "2026-05": {
+        "detections": 249,
+        "weeks": 4,
+        "tested": 4786,
+        "positive": 249,
+        "testWeeks": 4
+      },
+      "2026-06": {
+        "detections": 229,
+        "weeks": 5,
+        "tested": 6327,
+        "positive": 229,
+        "testWeeks": 5
+      },
+      "2026-07": {
+        "detections": 85,
+        "weeks": 4,
+        "tested": 4587,
+        "positive": 85,
+        "testWeeks": 4
+      },
+      "2026-08": {
+        "detections": 151,
+        "weeks": 5,
+        "tested": 6339,
+        "positive": 151,
+        "testWeeks": 5
+      },
+      "2026-09": {
+        "detections": 169,
+        "weeks": 4,
+        "tested": 7846,
+        "positive": 169,
+        "testWeeks": 4
+      },
+      "2026-10": {
+        "detections": 604,
+        "weeks": 4,
+        "tested": 9597,
+        "positive": 604,
+        "testWeeks": 4
+      },
+      "2026-11": {
+        "detections": 2116,
+        "weeks": 4,
+        "tested": 11263,
+        "positive": 2116,
+        "testWeeks": 4
+      }
+    },
+    "ISL": {
+      "2010-12": {
+        "detections": 5,
+        "weeks": 4,
+        "tested": 44,
+        "positive": 5,
+        "testWeeks": 4
+      },
+      "2011-01": {
+        "detections": 40,
+        "weeks": 5,
+        "tested": 218,
+        "positive": 40,
+        "testWeeks": 5
+      },
+      "2011-02": {
+        "detections": 60,
+        "weeks": 4,
+        "tested": 180,
+        "positive": 60,
+        "testWeeks": 4
+      },
+      "2011-03": {
+        "detections": 37,
+        "weeks": 4,
+        "tested": 99,
+        "positive": 37,
+        "testWeeks": 4
+      },
+      "2011-04": {
+        "detections": 6,
+        "weeks": 4,
+        "tested": 42,
+        "positive": 6,
+        "testWeeks": 4
+      },
+      "2011-05": {
+        "detections": 1,
+        "weeks": 5,
+        "tested": 44,
+        "positive": 1,
+        "testWeeks": 5
+      },
+      "2011-06": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 14,
+        "positive": 0,
+        "testWeeks": 3
+      },
+      "2011-07": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 15,
+        "positive": 0,
+        "testWeeks": 4
+      },
+      "2011-08": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 10,
+        "positive": 0,
+        "testWeeks": 4
+      },
+      "2011-09": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 14,
+        "positive": 0,
+        "testWeeks": 4
+      },
+      "2011-10": {
+        "detections": 0,
+        "weeks": 5,
+        "tested": 17,
+        "positive": 0,
+        "testWeeks": 4
+      },
+      "2011-11": {
+        "detections": 1,
+        "weeks": 4,
+        "tested": 32,
+        "positive": 1,
+        "testWeeks": 4
+      },
+      "2011-12": {
+        "detections": 6,
+        "weeks": 4,
+        "tested": 56,
+        "positive": 6,
+        "testWeeks": 4
+      },
+      "2012-01": {
+        "detections": 22,
+        "weeks": 5,
+        "tested": 110,
+        "positive": 22,
+        "testWeeks": 5
+      },
+      "2012-02": {
+        "detections": 65,
+        "weeks": 4,
+        "tested": 175,
+        "positive": 65,
+        "testWeeks": 4
+      },
+      "2012-03": {
+        "detections": 28,
+        "weeks": 4,
+        "tested": 105,
+        "positive": 28,
+        "testWeeks": 4
+      },
+      "2012-04": {
+        "detections": 2,
+        "weeks": 5,
+        "tested": 55,
+        "positive": 2,
+        "testWeeks": 5
+      },
+      "2012-05": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 27,
+        "positive": 0,
+        "testWeeks": 4
+      },
+      "2012-06": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 16,
+        "positive": 0,
+        "testWeeks": 4
+      },
+      "2012-07": {
+        "detections": 0,
+        "weeks": 5,
+        "tested": 20,
+        "positive": 0,
+        "testWeeks": 5
+      },
+      "2012-08": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 22,
+        "positive": 0,
+        "testWeeks": 4
+      },
+      "2012-09": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 28,
+        "positive": 0,
+        "testWeeks": 4
+      },
+      "2012-10": {
+        "detections": 2,
+        "weeks": 5,
+        "tested": 61,
+        "positive": 2,
+        "testWeeks": 5
+      },
+      "2012-11": {
+        "detections": 1,
+        "weeks": 4,
+        "tested": 112,
+        "positive": 1,
+        "testWeeks": 4
+      },
+      "2012-12": {
+        "detections": 18,
+        "weeks": 5,
+        "tested": 152,
+        "positive": 18,
+        "testWeeks": 5
+      },
+      "2013-01": {
+        "detections": 92,
+        "weeks": 4,
+        "tested": 323,
+        "positive": 92,
+        "testWeeks": 4
+      },
+      "2013-02": {
+        "detections": 60,
+        "weeks": 4,
+        "tested": 194,
+        "positive": 60,
+        "testWeeks": 4
+      },
+      "2013-03": {
+        "detections": 35,
+        "weeks": 4,
+        "tested": 117,
+        "positive": 35,
+        "testWeeks": 4
+      },
+      "2013-04": {
+        "detections": 26,
+        "weeks": 5,
+        "tested": 147,
+        "positive": 26,
+        "testWeeks": 5
+      },
+      "2013-05": {
+        "detections": 11,
+        "weeks": 4,
+        "tested": 83,
+        "positive": 11,
+        "testWeeks": 4
+      },
+      "2013-06": {
+        "detections": 2,
+        "weeks": 4,
+        "tested": 27,
+        "positive": 2,
+        "testWeeks": 4
+      },
+      "2013-07": {
+        "detections": 0,
+        "weeks": 5,
+        "tested": 17,
+        "positive": 0,
+        "testWeeks": 5
+      },
+      "2013-08": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 15,
+        "positive": 0,
+        "testWeeks": 4
+      },
+      "2013-09": {
+        "detections": 0,
+        "weeks": 5,
+        "tested": 24,
+        "positive": 0,
+        "testWeeks": 5
+      },
+      "2013-10": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 34,
+        "positive": 0,
+        "testWeeks": 4
+      },
+      "2013-11": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 72,
+        "positive": 0,
+        "testWeeks": 4
+      },
+      "2013-12": {
+        "detections": 2,
+        "weeks": 5,
+        "tested": 127,
+        "positive": 2,
+        "testWeeks": 5
+      },
+      "2014-01": {
+        "detections": 18,
+        "weeks": 4,
+        "tested": 154,
+        "positive": 18,
+        "testWeeks": 4
+      },
+      "2014-02": {
+        "detections": 69,
+        "weeks": 4,
+        "tested": 268,
+        "positive": 69,
+        "testWeeks": 4
+      },
+      "2014-03": {
+        "detections": 44,
+        "weeks": 5,
+        "tested": 241,
+        "positive": 44,
+        "testWeeks": 5
+      },
+      "2014-04": {
+        "detections": 3,
+        "weeks": 4,
+        "tested": 57,
+        "positive": 3,
+        "testWeeks": 4
+      },
+      "2014-05": {
+        "detections": 9,
+        "weeks": 4,
+        "tested": 53,
+        "positive": 9,
+        "testWeeks": 4
+      },
+      "2014-06": {
+        "detections": 1,
+        "weeks": 5,
+        "tested": 44,
+        "positive": 1,
+        "testWeeks": 5
+      },
+      "2014-07": {
+        "detections": 1,
+        "weeks": 4,
+        "tested": 27,
+        "positive": 1,
+        "testWeeks": 4
+      },
+      "2014-08": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 13,
+        "positive": 0,
+        "testWeeks": 3
+      },
+      "2014-09": {
+        "detections": 0,
+        "weeks": 5,
+        "tested": 39,
+        "positive": 0,
+        "testWeeks": 5
+      },
+      "2014-10": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 48,
+        "positive": 0,
+        "testWeeks": 4
+      },
+      "2014-11": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 55,
+        "positive": 0,
+        "testWeeks": 4
+      },
+      "2014-12": {
+        "detections": 6,
+        "weeks": 5,
+        "tested": 87,
+        "positive": 6,
+        "testWeeks": 5
+      },
+      "2015-01": {
+        "detections": 42,
+        "weeks": 4,
+        "tested": 198,
+        "positive": 42,
+        "testWeeks": 4
+      },
+      "2015-02": {
+        "detections": 129,
+        "weeks": 4,
+        "tested": 376,
+        "positive": 129,
+        "testWeeks": 4
+      },
+      "2015-03": {
+        "detections": 69,
+        "weeks": 5,
+        "tested": 274,
+        "positive": 69,
+        "testWeeks": 5
+      },
+      "2015-04": {
+        "detections": 25,
+        "weeks": 4,
+        "tested": 112,
+        "positive": 25,
+        "testWeeks": 4
+      },
+      "2015-05": {
+        "detections": 12,
+        "weeks": 4,
+        "tested": 92,
+        "positive": 12,
+        "testWeeks": 4
+      },
+      "2015-06": {
+        "detections": 2,
+        "weeks": 5,
+        "tested": 61,
+        "positive": 2,
+        "testWeeks": 5
+      },
+      "2015-07": {
+        "detections": 2,
+        "weeks": 4,
+        "tested": 39,
+        "positive": 2,
+        "testWeeks": 4
+      },
+      "2015-08": {
+        "detections": 0,
+        "weeks": 5,
+        "tested": 53,
+        "positive": 0,
+        "testWeeks": 5
+      },
+      "2015-09": {
+        "detections": 1,
+        "weeks": 4,
+        "tested": 58,
+        "positive": 1,
+        "testWeeks": 4
+      },
+      "2015-10": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 62,
+        "positive": 0,
+        "testWeeks": 4
+      },
+      "2015-11": {
+        "detections": 0,
+        "weeks": 5,
+        "tested": 109,
+        "positive": 0,
+        "testWeeks": 5
+      },
+      "2015-12": {
+        "detections": 3,
+        "weeks": 4,
+        "tested": 111,
+        "positive": 3,
+        "testWeeks": 4
+      },
+      "2016-01": {
+        "detections": 15,
+        "weeks": 3,
+        "tested": 120,
+        "positive": 15,
+        "testWeeks": 3
+      },
+      "2016-02": {
+        "detections": 162,
+        "weeks": 5,
+        "tested": 545,
+        "positive": 162,
+        "testWeeks": 5
+      },
+      "2016-03": {
+        "detections": 84,
+        "weeks": 4,
+        "tested": 361,
+        "positive": 84,
+        "testWeeks": 4
+      },
+      "2016-04": {
+        "detections": 25,
+        "weeks": 4,
+        "tested": 143,
+        "positive": 25,
+        "testWeeks": 4
+      },
+      "2016-05": {
+        "detections": 9,
+        "weeks": 5,
+        "tested": 92,
+        "positive": 9,
+        "testWeeks": 5
+      },
+      "2016-06": {
+        "detections": 2,
+        "weeks": 4,
+        "tested": 55,
+        "positive": 2,
+        "testWeeks": 4
+      },
+      "2016-07": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 38,
+        "positive": 0,
+        "testWeeks": 4
+      },
+      "2016-08": {
+        "detections": 0,
+        "weeks": 5,
+        "tested": 59,
+        "positive": 0,
+        "testWeeks": 5
+      },
+      "2016-09": {
+        "detections": 12,
+        "weeks": 4,
+        "tested": 173,
+        "positive": 12,
+        "testWeeks": 4
+      },
+      "2016-10": {
+        "detections": 0,
+        "weeks": 5,
+        "tested": 151,
+        "positive": 0,
+        "testWeeks": 5
+      },
+      "2016-11": {
+        "detections": 2,
+        "weeks": 4,
+        "tested": 107,
+        "positive": 2,
+        "testWeeks": 4
+      },
+      "2016-12": {
+        "detections": 50,
+        "weeks": 4,
+        "tested": 283,
+        "positive": 50,
+        "testWeeks": 4
+      },
+      "2017-01": {
+        "detections": 175,
+        "weeks": 5,
+        "tested": 716,
+        "positive": 175,
+        "testWeeks": 5
+      },
+      "2017-02": {
+        "detections": 160,
+        "weeks": 4,
+        "tested": 503,
+        "positive": 160,
+        "testWeeks": 4
+      },
+      "2017-03": {
+        "detections": 124,
+        "weeks": 4,
+        "tested": 400,
+        "positive": 124,
+        "testWeeks": 4
+      },
+      "2017-04": {
+        "detections": 88,
+        "weeks": 4,
+        "tested": 328,
+        "positive": 88,
+        "testWeeks": 4
+      },
+      "2017-05": {
+        "detections": 32,
+        "weeks": 5,
+        "tested": 200,
+        "positive": 32,
+        "testWeeks": 5
+      },
+      "2017-06": {
+        "detections": 4,
+        "weeks": 4,
+        "tested": 105,
+        "positive": 4,
+        "testWeeks": 4
+      },
+      "2017-07": {
+        "detections": 1,
+        "weeks": 5,
+        "tested": 102,
+        "positive": 1,
+        "testWeeks": 5
+      },
+      "2017-08": {
+        "detections": 2,
+        "weeks": 4,
+        "tested": 74,
+        "positive": 2,
+        "testWeeks": 4
+      },
+      "2017-09": {
+        "detections": 9,
+        "weeks": 4,
+        "tested": 193,
+        "positive": 9,
+        "testWeeks": 4
+      },
+      "2017-10": {
+        "detections": 4,
+        "weeks": 5,
+        "tested": 200,
+        "positive": 4,
+        "testWeeks": 5
+      },
+      "2017-11": {
+        "detections": 6,
+        "weeks": 4,
+        "tested": 176,
+        "positive": 6,
+        "testWeeks": 4
+      },
+      "2017-12": {
+        "detections": 49,
+        "weeks": 4,
+        "tested": 335,
+        "positive": 49,
+        "testWeeks": 4
+      },
+      "2018-01": {
+        "detections": 173,
+        "weeks": 5,
+        "tested": 793,
+        "positive": 173,
+        "testWeeks": 5
+      },
+      "2018-02": {
+        "detections": 162,
+        "weeks": 4,
+        "tested": 514,
+        "positive": 162,
+        "testWeeks": 4
+      },
+      "2018-03": {
+        "detections": 154,
+        "weeks": 4,
+        "tested": 520,
+        "positive": 154,
+        "testWeeks": 4
+      },
+      "2018-04": {
+        "detections": 40,
+        "weeks": 5,
+        "tested": 271,
+        "positive": 40,
+        "testWeeks": 5
+      },
+      "2018-05": {
+        "detections": 18,
+        "weeks": 4,
+        "tested": 205,
+        "positive": 18,
+        "testWeeks": 4
+      },
+      "2018-06": {
+        "detections": 3,
+        "weeks": 4,
+        "tested": 134,
+        "positive": 3,
+        "testWeeks": 4
+      },
+      "2018-07": {
+        "detections": 0,
+        "weeks": 5,
+        "tested": 106,
+        "positive": 0,
+        "testWeeks": 5
+      },
+      "2018-08": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 78,
+        "positive": 0,
+        "testWeeks": 4
+      },
+      "2018-09": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 104,
+        "positive": 0,
+        "testWeeks": 4
+      },
+      "2018-10": {
+        "detections": 11,
+        "weeks": 5,
+        "tested": 188,
+        "positive": 11,
+        "testWeeks": 5
+      },
+      "2018-11": {
+        "detections": 18,
+        "weeks": 4,
+        "tested": 232,
+        "positive": 18,
+        "testWeeks": 4
+      },
+      "2018-12": {
+        "detections": 26,
+        "weeks": 5,
+        "tested": 391,
+        "positive": 26,
+        "testWeeks": 5
+      },
+      "2019-01": {
+        "detections": 29,
+        "weeks": 4,
+        "tested": 294,
+        "positive": 29,
+        "testWeeks": 4
+      },
+      "2019-02": {
+        "detections": 95,
+        "weeks": 4,
+        "tested": 381,
+        "positive": 95,
+        "testWeeks": 4
+      },
+      "2019-03": {
+        "detections": 119,
+        "weeks": 4,
+        "tested": 486,
+        "positive": 119,
+        "testWeeks": 4
+      },
+      "2019-04": {
+        "detections": 51,
+        "weeks": 5,
+        "tested": 331,
+        "positive": 51,
+        "testWeeks": 5
+      },
+      "2019-05": {
+        "detections": 16,
+        "weeks": 4,
+        "tested": 177,
+        "positive": 16,
+        "testWeeks": 4
+      },
+      "2019-06": {
+        "detections": 3,
+        "weeks": 4,
+        "tested": 139,
+        "positive": 3,
+        "testWeeks": 4
+      },
+      "2019-07": {
+        "detections": 1,
+        "weeks": 5,
+        "tested": 119,
+        "positive": 1,
+        "testWeeks": 5
+      },
+      "2019-08": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 79,
+        "positive": 0,
+        "testWeeks": 4
+      },
+      "2019-09": {
+        "detections": 0,
+        "weeks": 5,
+        "tested": 128,
+        "positive": 0,
+        "testWeeks": 5
+      },
+      "2019-10": {
+        "detections": 27,
+        "weeks": 4,
+        "tested": 299,
+        "positive": 27,
+        "testWeeks": 4
+      },
+      "2019-11": {
+        "detections": 6,
+        "weeks": 4,
+        "tested": 215,
+        "positive": 6,
+        "testWeeks": 4
+      },
+      "2019-12": {
+        "detections": 47,
+        "weeks": 5,
+        "tested": 347,
+        "positive": 47,
+        "testWeeks": 5
+      },
+      "2020-01": {
+        "detections": 82,
+        "weeks": 4,
+        "tested": 439,
+        "positive": 82,
+        "testWeeks": 4
+      },
+      "2020-02": {
+        "detections": 139,
+        "weeks": 4,
+        "tested": 625,
+        "positive": 139,
+        "testWeeks": 4
+      },
+      "2020-03": {
+        "detections": 127,
+        "weeks": 5,
+        "tested": 1326,
+        "positive": 127,
+        "testWeeks": 5
+      },
+      "2020-04": {
+        "detections": 3,
+        "weeks": 4,
+        "tested": 581,
+        "positive": 3,
+        "testWeeks": 4
+      },
+      "2020-05": {
+        "detections": 0,
+        "weeks": 4,
+        "tested": 235,
+        "positive": 0,
+        "testWeeks": 4
+      },
+      "2020-06": {
+        "detections": 0,
+        "weeks": 2,
+        "tested": 80,
+        "positive": 0,
+        "testWeeks": 2
+      },
+      "2021-11": {
+        "detections": 1,
+        "weeks": 1,
+        "tested": 169,
+        "positive": 1,
+        "testWeeks": 1
+      },
+      "2021-12": {
+        "detections": 3,
+        "weeks": 2,
+        "tested": 467,
+        "positive": 3,
+        "testWeeks": 2
+      },
+      "2022-01": {
+        "detections": 3,
+        "weeks": 2,
+        "tested": 290,
+        "positive": 3,
+        "testWeeks": 2
+      },
+      "2022-02": {
+        "detections": 21,
+        "weeks": 4,
+        "tested": 607,
+        "positive": 21,
+        "testWeeks": 4
+      },
+      "2022-03": {
+        "detections": 344,
+        "weeks": 4,
+        "tested": 1169,
+        "positive": 344,
+        "testWeeks": 4
+      },
+      "2022-04": {
+        "detections": 297,
+        "weeks": 4,
+        "tested": 992,
+        "positive": 297,
+        "testWeeks": 4
+      },
+      "2022-05": {
+        "detections": 34,
+        "weeks": 4,
+        "tested": 606,
+        "positive": 34,
+        "testWeeks": 4
+      },
+      "2022-06": {
+        "detections": 1,
+        "weeks": 1,
+        "tested": 169,
+        "positive": 1,
+        "testWeeks": 1
+      },
+      "2022-07": {
+        "detections": 1,
+        "weeks": 1,
+        "tested": 136,
+        "positive": 1,
+        "testWeeks": 1
+      },
+      "2022-08": {
+        "detections": 2,
+        "weeks": 1,
+        "tested": 110,
+        "positive": 2,
+        "testWeeks": 1
+      },
+      "2022-09": {
+        "detections": 1,
+        "weeks": 1,
+        "tested": 100,
+        "positive": 1,
+        "testWeeks": 1
+      },
+      "2022-10": {
+        "detections": 59,
+        "weeks": 4,
+        "tested": 625,
+        "positive": 59,
+        "testWeeks": 4
+      },
+      "2022-11": {
+        "detections": 126,
+        "weeks": 4,
+        "tested": 1063,
+        "positive": 126,
+        "testWeeks": 4
+      },
+      "2022-12": {
+        "detections": 282,
+        "weeks": 4,
+        "tested": 1459,
+        "positive": 282,
+        "testWeeks": 4
+      },
+      "2023-01": {
+        "detections": 180,
+        "weeks": 5,
+        "tested": 1723,
+        "positive": 180,
+        "testWeeks": 5
+      },
+      "2023-02": {
+        "detections": 178,
+        "weeks": 4,
+        "tested": 1097,
+        "positive": 178,
+        "testWeeks": 4
+      },
+      "2023-03": {
+        "detections": 163,
+        "weeks": 4,
+        "tested": 985,
+        "positive": 163,
+        "testWeeks": 4
+      },
+      "2023-04": {
+        "detections": 41,
+        "weeks": 4,
+        "tested": 593,
+        "positive": 41,
+        "testWeeks": 4
+      },
+      "2023-05": {
+        "detections": 8,
+        "weeks": 4,
+        "tested": 535,
+        "positive": 8,
+        "testWeeks": 4
+      },
+      "2023-06": {
+        "detections": 7,
+        "weeks": 4,
+        "tested": 551,
+        "positive": 7,
+        "testWeeks": 4
+      },
+      "2023-07": {
+        "detections": 3,
+        "weeks": 2,
+        "tested": 273,
+        "positive": 3,
+        "testWeeks": 2
+      },
+      "2023-08": {
+        "detections": 5,
+        "weeks": 3,
+        "tested": 503,
+        "positive": 5,
+        "testWeeks": 3
+      },
+      "2023-09": {
+        "detections": 5,
+        "weeks": 2,
+        "tested": 488,
+        "positive": 5,
+        "testWeeks": 2
+      },
+      "2023-10": {
+        "detections": 23,
+        "weeks": 5,
+        "tested": 1067,
+        "positive": 23,
+        "testWeeks": 5
+      },
+      "2023-11": {
+        "detections": 70,
+        "weeks": 4,
+        "tested": 1037,
+        "positive": 70,
+        "testWeeks": 4
+      },
+      "2023-12": {
+        "detections": 158,
+        "weeks": 4,
+        "tested": 1169,
+        "positive": 158,
+        "testWeeks": 4
+      },
+      "2024-01": {
+        "detections": 163,
+        "weeks": 5,
+        "tested": 1213,
+        "positive": 163,
+        "testWeeks": 5
+      },
+      "2024-02": {
+        "detections": 168,
+        "weeks": 4,
+        "tested": 912,
+        "positive": 168,
+        "testWeeks": 4
+      },
+      "2024-03": {
+        "detections": 116,
+        "weeks": 4,
+        "tested": 850,
+        "positive": 116,
+        "testWeeks": 4
+      },
+      "2024-04": {
+        "detections": 151,
+        "weeks": 5,
+        "tested": 1194,
+        "positive": 151,
+        "testWeeks": 5
+      },
+      "2024-05": {
+        "detections": 25,
+        "weeks": 4,
+        "tested": 857,
+        "positive": 25,
+        "testWeeks": 4
+      },
+      "2024-07": {
+        "detections": 6,
+        "weeks": 3,
+        "tested": 709,
+        "positive": 6,
+        "testWeeks": 3
+      },
+      "2024-08": {
+        "detections": 7,
+        "weeks": 4,
+        "tested": 753,
+        "positive": 7,
+        "testWeeks": 4
+      },
+      "2024-09": {
+        "detections": 2,
+        "weeks": 2,
+        "tested": 423,
+        "positive": 2,
+        "testWeeks": 2
+      },
+      "2024-10": {
+        "detections": 19,
+        "weeks": 4,
+        "tested": 790,
+        "positive": 19,
+        "testWeeks": 4
+      },
+      "2024-11": {
+        "detections": 22,
+        "weeks": 4,
+        "tested": 879,
+        "positive": 22,
+        "testWeeks": 4
+      },
+      "2024-12": {
+        "detections": 168,
+        "weeks": 5,
+        "tested": 1491,
+        "positive": 168,
+        "testWeeks": 5
+      },
+      "2025-01": {
+        "detections": 214,
+        "weeks": 4,
+        "tested": 1190,
+        "positive": 214,
+        "testWeeks": 4
+      },
+      "2025-02": {
+        "detections": 135,
+        "weeks": 4,
+        "tested": 921,
+        "positive": 135,
+        "testWeeks": 4
+      },
+      "2025-03": {
+        "detections": 112,
+        "weeks": 5,
+        "tested": 947,
+        "positive": 112,
+        "testWeeks": 5
+      },
+      "2025-04": {
+        "detections": 42,
+        "weeks": 4,
+        "tested": 653,
+        "positive": 42,
+        "testWeeks": 4
+      },
+      "2025-05": {
+        "detections": 23,
+        "weeks": 4,
+        "tested": 664,
+        "positive": 23,
+        "testWeeks": 4
+      },
+      "2025-06": {
+        "detections": 44,
+        "weeks": 5,
+        "tested": 935,
+        "positive": 44,
+        "testWeeks": 5
+      },
+      "2025-07": {
+        "detections": 16,
+        "weeks": 4,
+        "tested": 703,
+        "positive": 16,
+        "testWeeks": 4
+      },
+      "2025-08": {
+        "detections": 1,
+        "weeks": 4,
+        "tested": 542,
+        "positive": 1,
+        "testWeeks": 4
+      },
+      "2025-09": {
+        "detections": 34,
+        "weeks": 5,
+        "tested": 848,
+        "positive": 34,
+        "testWeeks": 5
+      },
+      "2025-10": {
+        "detections": 82,
+        "weeks": 4,
+        "tested": 803,
+        "positive": 82,
+        "testWeeks": 4
+      },
+      "2025-11": {
+        "detections": 282,
+        "weeks": 4,
+        "tested": 1119,
+        "positive": 282,
+        "testWeeks": 4
+      },
+      "2025-12": {
+        "detections": 365,
+        "weeks": 5,
+        "tested": 1509,
+        "positive": 365,
+        "testWeeks": 5
+      },
+      "2026-01": {
+        "detections": 54,
+        "weeks": 4,
+        "tested": 923,
+        "positive": 54,
+        "testWeeks": 4
+      },
+      "2026-02": {
+        "detections": 58,
+        "weeks": 4,
+        "tested": 903,
+        "positive": 58,
+        "testWeeks": 4
+      },
+      "2026-03": {
+        "detections": 72,
+        "weeks": 5,
+        "tested": 959,
+        "positive": 72,
+        "testWeeks": 5
+      },
+      "2026-04": {
+        "detections": 39,
+        "weeks": 4,
+        "tested": 668,
+        "positive": 39,
+        "testWeeks": 4
+      },
+      "2026-05": {
+        "detections": 14,
+        "weeks": 4,
+        "tested": 569,
+        "positive": 14,
+        "testWeeks": 4
+      },
+      "2026-06": {
+        "detections": 6,
+        "weeks": 5,
+        "tested": 740,
+        "positive": 6,
+        "testWeeks": 5
+      },
+      "2026-07": {
+        "detections": 6,
+        "weeks": 4,
+        "tested": 508,
+        "positive": 6,
+        "testWeeks": 4
+      },
+      "2026-08": {
+        "detections": 18,
+        "weeks": 5,
+        "tested": 736,
+        "positive": 18,
+        "testWeeks": 5
+      },
+      "2026-09": {
+        "detections": 39,
+        "weeks": 4,
+        "tested": 641,
+        "positive": 39,
+        "testWeeks": 4
+      },
+      "2026-10": {
+        "detections": 64,
+        "weeks": 4,
+        "tested": 886,
+        "positive": 64,
+        "testWeeks": 4
+      },
+      "2026-11": {
+        "detections": 168,
+        "weeks": 5,
+        "tested": 1337,
+        "positive": 168,
+        "testWeeks": 5
+      }
+    },
+    "JPN": {
+      "2009-01": {
+        "detections": 2868,
+        "weeks": 4
+      },
+      "2009-02": {
+        "detections": 1605,
+        "weeks": 4
+      },
+      "2009-03": {
+        "detections": 1035,
+        "weeks": 5
+      },
+      "2009-04": {
+        "detections": 401,
+        "weeks": 4
+      },
+      "2009-05": {
+        "detections": 1029,
+        "weeks": 4
+      },
+      "2009-06": {
+        "detections": 1271,
+        "weeks": 5
+      },
+      "2009-07": {
+        "detections": 3774,
+        "weeks": 4
+      },
+      "2009-08": {
+        "detections": 5329,
+        "weeks": 5
+      },
+      "2009-09": {
+        "detections": 2473,
+        "weeks": 4
+      },
+      "2009-10": {
+        "detections": 5081,
+        "weeks": 4
+      },
+      "2009-11": {
+        "detections": 7382,
+        "weeks": 5
+      },
+      "2009-12": {
+        "detections": 3082,
+        "weeks": 4
+      },
+      "2010-01": {
+        "detections": 1934,
+        "weeks": 4
+      },
+      "2010-02": {
+        "detections": 1044,
+        "weeks": 4
+      },
+      "2010-03": {
+        "detections": 331,
+        "weeks": 5
+      },
+      "2010-04": {
+        "detections": 115,
+        "weeks": 4
+      },
+      "2010-05": {
+        "detections": 137,
+        "weeks": 5
+      },
+      "2010-06": {
+        "detections": 41,
+        "weeks": 4
+      },
+      "2010-07": {
+        "detections": 50,
+        "weeks": 4
+      },
+      "2010-08": {
+        "detections": 119,
+        "weeks": 5
+      },
+      "2010-09": {
+        "detections": 151,
+        "weeks": 4
+      },
+      "2010-10": {
+        "detections": 229,
+        "weeks": 4
+      },
+      "2010-11": {
+        "detections": 589,
+        "weeks": 5
+      },
+      "2010-12": {
+        "detections": 1292,
+        "weeks": 4
+      },
+      "2011-01": {
+        "detections": 5532,
+        "weeks": 5
+      },
+      "2011-02": {
+        "detections": 2113,
+        "weeks": 4
+      },
+      "2011-03": {
+        "detections": 1060,
+        "weeks": 4
+      },
+      "2011-04": {
+        "detections": 669,
+        "weeks": 4
+      },
+      "2011-05": {
+        "detections": 243,
+        "weeks": 5
+      },
+      "2011-06": {
+        "detections": 36,
+        "weeks": 4
+      },
+      "2011-07": {
+        "detections": 9,
+        "weeks": 4
+      },
+      "2011-08": {
+        "detections": 4,
+        "weeks": 5
+      },
+      "2011-09": {
+        "detections": 15,
+        "weeks": 4
+      },
+      "2011-10": {
+        "detections": 108,
+        "weeks": 5
+      },
+      "2011-11": {
+        "detections": 181,
+        "weeks": 4
+      },
+      "2011-12": {
+        "detections": 582,
+        "weeks": 4
+      },
+      "2012-01": {
+        "detections": 2982,
+        "weeks": 5
+      },
+      "2012-02": {
+        "detections": 1767,
+        "weeks": 4
+      },
+      "2012-03": {
+        "detections": 867,
+        "weeks": 4
+      },
+      "2012-04": {
+        "detections": 489,
+        "weeks": 5
+      },
+      "2012-05": {
+        "detections": 93,
+        "weeks": 4
+      },
+      "2012-06": {
+        "detections": 33,
+        "weeks": 4
+      },
+      "2012-07": {
+        "detections": 41,
+        "weeks": 5
+      },
+      "2012-08": {
+        "detections": 43,
+        "weeks": 4
+      },
+      "2012-09": {
+        "detections": 98,
+        "weeks": 4
+      },
+      "2012-10": {
+        "detections": 45,
+        "weeks": 5
+      },
+      "2012-11": {
+        "detections": 99,
+        "weeks": 4
+      },
+      "2012-12": {
+        "detections": 757,
+        "weeks": 5
+      },
+      "2013-01": {
+        "detections": 2760,
+        "weeks": 4
+      },
+      "2013-02": {
+        "detections": 1398,
+        "weeks": 4
+      },
+      "2013-03": {
+        "detections": 744,
+        "weeks": 4
+      },
+      "2013-04": {
+        "detections": 442,
+        "weeks": 5
+      },
+      "2013-05": {
+        "detections": 223,
+        "weeks": 4
+      },
+      "2013-06": {
+        "detections": 51,
+        "weeks": 4
+      },
+      "2013-07": {
+        "detections": 15,
+        "weeks": 5
+      },
+      "2013-08": {
+        "detections": 9,
+        "weeks": 4
+      },
+      "2013-09": {
+        "detections": 37,
+        "weeks": 5
+      },
+      "2013-10": {
+        "detections": 54,
+        "weeks": 4
+      },
+      "2013-11": {
+        "detections": 181,
+        "weeks": 4
+      },
+      "2013-12": {
+        "detections": 561,
+        "weeks": 5
+      },
+      "2014-01": {
+        "detections": 3102,
+        "weeks": 4
+      },
+      "2014-02": {
+        "detections": 2232,
+        "weeks": 4
+      },
+      "2014-03": {
+        "detections": 1493,
+        "weeks": 5
+      },
+      "2014-04": {
+        "detections": 394,
+        "weeks": 4
+      },
+      "2014-05": {
+        "detections": 100,
+        "weeks": 4
+      },
+      "2014-06": {
+        "detections": 19,
+        "weeks": 5
+      },
+      "2014-07": {
+        "detections": 7,
+        "weeks": 4
+      },
+      "2014-08": {
+        "detections": 16,
+        "weeks": 4
+      },
+      "2014-09": {
+        "detections": 62,
+        "weeks": 5
+      },
+      "2014-10": {
+        "detections": 51,
+        "weeks": 4
+      },
+      "2014-11": {
+        "detections": 416,
+        "weeks": 4
+      },
+      "2014-12": {
+        "detections": 1672,
+        "weeks": 5
+      },
+      "2015-01": {
+        "detections": 2054,
+        "weeks": 4
+      },
+      "2015-02": {
+        "detections": 940,
+        "weeks": 4
+      },
+      "2015-03": {
+        "detections": 607,
+        "weeks": 5
+      },
+      "2015-04": {
+        "detections": 229,
+        "weeks": 4
+      },
+      "2015-05": {
+        "detections": 63,
+        "weeks": 4
+      },
+      "2015-06": {
+        "detections": 36,
+        "weeks": 5
+      },
+      "2015-07": {
+        "detections": 11,
+        "weeks": 4
+      },
+      "2015-08": {
+        "detections": 33,
+        "weeks": 5
+      },
+      "2015-09": {
+        "detections": 26,
+        "weeks": 4
+      },
+      "2015-10": {
+        "detections": 64,
+        "weeks": 4
+      },
+      "2015-11": {
+        "detections": 136,
+        "weeks": 5
+      },
+      "2015-12": {
+        "detections": 227,
+        "weeks": 4
+      },
+      "2016-01": {
+        "detections": 2112,
+        "weeks": 4
+      },
+      "2016-02": {
+        "detections": 2813,
+        "weeks": 5
+      },
+      "2016-03": {
+        "detections": 1130,
+        "weeks": 4
+      },
+      "2016-04": {
+        "detections": 810,
+        "weeks": 4
+      },
+      "2016-05": {
+        "detections": 204,
+        "weeks": 5
+      },
+      "2016-06": {
+        "detections": 24,
+        "weeks": 4
+      },
+      "2016-07": {
+        "detections": 21,
+        "weeks": 4
+      },
+      "2016-08": {
+        "detections": 33,
+        "weeks": 5
+      },
+      "2016-09": {
+        "detections": 101,
+        "weeks": 4
+      },
+      "2016-10": {
+        "detections": 312,
+        "weeks": 5
+      },
+      "2016-11": {
+        "detections": 727,
+        "weeks": 4
+      },
+      "2016-12": {
+        "detections": 1253,
+        "weeks": 4
+      },
+      "2017-01": {
+        "detections": 2819,
+        "weeks": 5
+      },
+      "2017-02": {
+        "detections": 1886,
+        "weeks": 4
+      },
+      "2017-03": {
+        "detections": 1290,
+        "weeks": 4
+      },
+      "2017-04": {
+        "detections": 888,
+        "weeks": 4
+      },
+      "2017-05": {
+        "detections": 322,
+        "weeks": 5
+      },
+      "2017-06": {
+        "detections": 82,
+        "weeks": 4
+      },
+      "2017-07": {
+        "detections": 94,
+        "weeks": 5
+      },
+      "2017-08": {
+        "detections": 114,
+        "weeks": 4
+      },
+      "2017-09": {
+        "detections": 131,
+        "weeks": 4
+      },
+      "2017-10": {
+        "detections": 210,
+        "weeks": 5
+      },
+      "2017-11": {
+        "detections": 657,
+        "weeks": 4
+      },
+      "2017-12": {
+        "detections": 1851,
+        "weeks": 4
+      },
+      "2018-01": {
+        "detections": 3493,
+        "weeks": 5
+      },
+      "2018-02": {
+        "detections": 2118,
+        "weeks": 4
+      },
+      "2018-03": {
+        "detections": 1142,
+        "weeks": 4
+      },
+      "2018-04": {
+        "detections": 464,
+        "weeks": 5
+      },
+      "2018-05": {
+        "detections": 135,
+        "weeks": 4
+      },
+      "2018-06": {
+        "detections": 31,
+        "weeks": 4
+      },
+      "2018-07": {
+        "detections": 37,
+        "weeks": 5
+      },
+      "2018-08": {
+        "detections": 16,
+        "weeks": 4
+      },
+      "2018-09": {
+        "detections": 101,
+        "weeks": 4
+      },
+      "2018-10": {
+        "detections": 121,
+        "weeks": 5
+      },
+      "2018-11": {
+        "detections": 282,
+        "weeks": 4
+      },
+      "2018-12": {
+        "detections": 1403,
+        "weeks": 5
+      },
+      "2019-01": {
+        "detections": 3197,
+        "weeks": 4
+      },
+      "2019-02": {
+        "detections": 1636,
+        "weeks": 4
+      },
+      "2019-03": {
+        "detections": 731,
+        "weeks": 4
+      },
+      "2019-04": {
+        "detections": 622,
+        "weeks": 5
+      },
+      "2019-05": {
+        "detections": 232,
+        "weeks": 4
+      },
+      "2019-06": {
+        "detections": 72,
+        "weeks": 4
+      },
+      "2019-07": {
+        "detections": 46,
+        "weeks": 5
+      },
+      "2019-08": {
+        "detections": 61,
+        "weeks": 4
+      },
+      "2019-09": {
+        "detections": 381,
+        "weeks": 5
+      },
+      "2019-10": {
+        "detections": 290,
+        "weeks": 4
+      },
+      "2019-11": {
+        "detections": 787,
+        "weeks": 4
+      },
+      "2019-12": {
+        "detections": 2119,
+        "weeks": 5
+      },
+      "2020-01": {
+        "detections": 1745,
+        "weeks": 4
+      },
+      "2020-02": {
+        "detections": 883,
+        "weeks": 4
+      },
+      "2020-03": {
+        "detections": 182,
+        "weeks": 5
+      },
+      "2020-04": {
+        "detections": 5,
+        "weeks": 4
+      },
+      "2020-05": {
+        "detections": 0,
+        "weeks": 4
+      },
+      "2020-06": {
+        "detections": 0,
+        "weeks": 5
+      },
+      "2020-07": {
+        "detections": 0,
+        "weeks": 4
+      },
+      "2020-08": {
+        "detections": 0,
+        "weeks": 5
+      },
+      "2020-09": {
+        "detections": 0,
+        "weeks": 4
+      },
+      "2020-10": {
+        "detections": 2,
+        "weeks": 4
+      },
+      "2020-11": {
+        "detections": 0,
+        "weeks": 5
+      },
+      "2020-12": {
+        "detections": 0,
+        "weeks": 4
+      },
+      "2021-01": {
+        "detections": 0,
+        "weeks": 4
+      },
+      "2021-02": {
+        "detections": 2,
+        "weeks": 4
+      },
+      "2021-03": {
+        "detections": 2,
+        "weeks": 5
+      },
+      "2021-04": {
+        "detections": 0,
+        "weeks": 4
+      },
+      "2021-05": {
+        "detections": 0,
+        "weeks": 5
+      },
+      "2021-06": {
+        "detections": 1,
+        "weeks": 4
+      },
+      "2021-07": {
+        "detections": 0,
+        "weeks": 4
+      },
+      "2021-08": {
+        "detections": 0,
+        "weeks": 5
+      },
+      "2021-09": {
+        "detections": 0,
+        "weeks": 4
+      },
+      "2021-10": {
+        "detections": 0,
+        "weeks": 4
+      },
+      "2021-11": {
+        "detections": 0,
+        "weeks": 5
+      },
+      "2021-12": {
+        "detections": 4,
+        "weeks": 4
+      },
+      "2022-01": {
+        "detections": 0,
+        "weeks": 5
+      },
+      "2022-02": {
+        "detections": 1,
+        "weeks": 4
+      },
+      "2022-03": {
+        "detections": 0,
+        "weeks": 4
+      },
+      "2022-04": {
+        "detections": 0,
+        "weeks": 4
+      },
+      "2022-05": {
+        "detections": 0,
+        "weeks": 5
+      },
+      "2022-06": {
+        "detections": 1,
+        "weeks": 4
+      },
+      "2022-07": {
+        "detections": 25,
+        "weeks": 4
+      },
+      "2022-08": {
+        "detections": 24,
+        "weeks": 5
+      },
+      "2022-09": {
+        "detections": 9,
+        "weeks": 4
+      },
+      "2022-10": {
+        "detections": 5,
+        "weeks": 5
+      },
+      "2022-11": {
+        "detections": 31,
+        "weeks": 4
+      },
+      "2022-12": {
+        "detections": 177,
+        "weeks": 4
+      },
+      "2023-01": {
+        "detections": 1110,
+        "weeks": 5
+      },
+      "2023-02": {
+        "detections": 788,
+        "weeks": 4
+      },
+      "2023-03": {
+        "detections": 637,
+        "weeks": 4
+      },
+      "2023-04": {
+        "detections": 345,
+        "weeks": 4
+      },
+      "2023-05": {
+        "detections": 256,
+        "weeks": 5
+      },
+      "2023-06": {
+        "detections": 167,
+        "weeks": 4
+      },
+      "2023-07": {
+        "detections": 205,
+        "weeks": 5
+      },
+      "2023-08": {
+        "detections": 224,
+        "weeks": 4
+      },
+      "2023-09": {
+        "detections": 721,
+        "weeks": 4
+      },
+      "2023-10": {
+        "detections": 1382,
+        "weeks": 5
+      },
+      "2023-11": {
+        "detections": 1381,
+        "weeks": 4
+      },
+      "2023-12": {
+        "detections": 1189,
+        "weeks": 4
+      },
+      "2024-01": {
+        "detections": 1225,
+        "weeks": 5
+      },
+      "2024-02": {
+        "detections": 880,
+        "weeks": 4
+      },
+      "2024-03": {
+        "detections": 797,
+        "weeks": 4
+      },
+      "2024-04": {
+        "detections": 338,
+        "weeks": 5
+      },
+      "2024-05": {
+        "detections": 47,
+        "weeks": 4
+      },
+      "2024-06": {
+        "detections": 32,
+        "weeks": 4
+      },
+      "2024-07": {
+        "detections": 86,
+        "weeks": 5
+      },
+      "2024-08": {
+        "detections": 74,
+        "weeks": 4
+      },
+      "2024-09": {
+        "detections": 214,
+        "weeks": 5
+      },
+      "2024-10": {
+        "detections": 220,
+        "weeks": 4
+      },
+      "2024-11": {
+        "detections": 559,
+        "weeks": 4
+      },
+      "2024-12": {
+        "detections": 1649,
+        "weeks": 5
+      },
+      "2025-01": {
+        "detections": 1192,
+        "weeks": 4
+      },
+      "2025-02": {
+        "detections": 416,
+        "weeks": 4
+      },
+      "2025-03": {
+        "detections": 395,
+        "weeks": 5
+      },
+      "2025-04": {
+        "detections": 264,
+        "weeks": 4,
+        "tested": 4427,
+        "positive": 264,
+        "testWeeks": 4
+      },
+      "2025-05": {
+        "detections": 143,
+        "weeks": 4,
+        "tested": 4300,
+        "positive": 143,
+        "testWeeks": 4
+      },
+      "2025-06": {
+        "detections": 89,
+        "weeks": 5,
+        "tested": 5599,
+        "positive": 89,
+        "testWeeks": 5
+      },
+      "2025-07": {
+        "detections": 58,
+        "weeks": 4,
+        "tested": 4220,
+        "positive": 58,
+        "testWeeks": 4
+      },
+      "2025-08": {
+        "detections": 65,
+        "weeks": 4,
+        "tested": 3664,
+        "positive": 65,
+        "testWeeks": 4
+      },
+      "2025-09": {
+        "detections": 217,
+        "weeks": 5,
+        "tested": 5329,
+        "positive": 217,
+        "testWeeks": 5
+      },
+      "2025-10": {
+        "detections": 657,
+        "weeks": 4,
+        "tested": 4395,
+        "positive": 657,
+        "testWeeks": 4
+      },
+      "2025-11": {
+        "detections": 2069,
+        "weeks": 4,
+        "tested": 4719,
+        "positive": 2069,
+        "testWeeks": 4
+      },
+      "2025-12": {
+        "detections": 2140,
+        "weeks": 5,
+        "tested": 4684,
+        "positive": 2140,
+        "testWeeks": 5
+      },
+      "2026-01": {
+        "detections": 1408,
+        "weeks": 4,
+        "tested": 4283,
+        "positive": 1408,
+        "testWeeks": 4
+      },
+      "2026-02": {
+        "detections": 1963,
+        "weeks": 4,
+        "tested": 4384,
+        "positive": 1963,
+        "testWeeks": 4
+      },
+      "2026-03": {
+        "detections": 1133,
+        "weeks": 5,
+        "tested": 4723,
+        "positive": 1133,
+        "testWeeks": 5
+      },
+      "2026-04": {
+        "detections": 160,
+        "weeks": 4,
+        "tested": 3685,
+        "positive": 160,
+        "testWeeks": 4
+      },
+      "2026-05": {
+        "detections": 26,
+        "weeks": 4,
+        "tested": 3271,
+        "positive": 26,
+        "testWeeks": 4
+      },
+      "2026-06": {
+        "detections": 22,
+        "weeks": 5,
+        "tested": 4451,
+        "positive": 22,
+        "testWeeks": 5
+      },
+      "2026-07": {
+        "detections": 50,
+        "weeks": 4,
+        "tested": 3274,
+        "positive": 50,
+        "testWeeks": 4
+      },
+      "2026-08": {
+        "detections": 335,
+        "weeks": 5,
+        "tested": 3754,
+        "positive": 335,
+        "testWeeks": 5
+      },
+      "2026-09": {
+        "detections": 673,
+        "weeks": 4,
+        "tested": 3288,
+        "positive": 673,
+        "testWeeks": 4
+      },
+      "2026-10": {
+        "detections": 704,
+        "weeks": 4,
+        "tested": 3100,
+        "positive": 704,
+        "testWeeks": 4
+      },
+      "2026-11": {
+        "detections": 344,
+        "weeks": 4,
+        "tested": 1164,
+        "positive": 344,
+        "testWeeks": 4
+      }
+    },
+    "PRK": {
+      "2017-01": {
+        "detections": 25,
+        "weeks": 2,
+        "tested": 165,
+        "positive": 25,
+        "testWeeks": 2
+      },
+      "2017-02": {
+        "detections": 11,
+        "weeks": 1,
+        "tested": 80,
+        "positive": 11,
+        "testWeeks": 1
+      },
+      "2017-04": {
+        "detections": 5,
+        "weeks": 1,
+        "tested": 40,
+        "positive": 5,
+        "testWeeks": 1
+      },
+      "2017-05": {
+        "detections": 4,
+        "weeks": 1,
+        "tested": 40,
+        "positive": 4,
+        "testWeeks": 1
+      },
+      "2017-06": {
+        "detections": 5,
+        "weeks": 1,
+        "tested": 40,
+        "positive": 5,
+        "testWeeks": 1
+      },
+      "2017-07": {
+        "detections": 6,
+        "weeks": 2,
+        "tested": 40,
+        "positive": 6,
+        "testWeeks": 2
+      },
+      "2017-09": {
+        "detections": 3,
+        "weeks": 1,
+        "tested": 20,
+        "positive": 3,
+        "testWeeks": 1
+      },
+      "2017-10": {
+        "detections": 15,
+        "weeks": 1,
+        "tested": 90,
+        "positive": 15,
+        "testWeeks": 1
+      },
+      "2017-11": {
+        "detections": 15,
+        "weeks": 1,
+        "tested": 80,
+        "positive": 15,
+        "testWeeks": 1
+      },
+      "2017-12": {
+        "detections": 17,
+        "weeks": 1,
+        "tested": 80,
+        "positive": 17,
+        "testWeeks": 1
+      },
+      "2018-01": {
+        "detections": 417,
+        "weeks": 2,
+        "tested": 810,
+        "positive": 417,
+        "testWeeks": 2
+      },
+      "2018-02": {
+        "detections": 23,
+        "weeks": 1,
+        "tested": 80,
+        "positive": 23,
+        "testWeeks": 1
+      },
+      "2018-04": {
+        "detections": 12,
+        "weeks": 2,
+        "tested": 80,
+        "positive": 12,
+        "testWeeks": 2
+      },
+      "2018-06": {
+        "detections": 5,
+        "weeks": 1,
+        "tested": 40,
+        "positive": 5,
+        "testWeeks": 1
+      },
+      "2018-07": {
+        "detections": 0,
+        "weeks": 2,
+        "tested": 30,
+        "positive": 0,
+        "testWeeks": 2
+      },
+      "2018-09": {
+        "detections": 0,
+        "weeks": 1,
+        "tested": 15,
+        "positive": 0,
+        "testWeeks": 1
+      },
+      "2018-10": {
+        "detections": 6,
+        "weeks": 1,
+        "tested": 40,
+        "positive": 6,
+        "testWeeks": 1
+      },
+      "2018-11": {
+        "detections": 4,
+        "weeks": 1,
+        "tested": 60,
+        "positive": 4,
+        "testWeeks": 1
+      },
+      "2018-12": {
+        "detections": 17,
+        "weeks": 2,
+        "tested": 200,
+        "positive": 17,
+        "testWeeks": 2
+      },
+      "2019-01": {
+        "detections": 64,
+        "weeks": 1,
+        "tested": 117,
+        "positive": 64,
+        "testWeeks": 1
+      },
+      "2019-02": {
+        "detections": 42,
+        "weeks": 1,
+        "tested": 100,
+        "positive": 42,
+        "testWeeks": 1
+      },
+      "2019-04": {
+        "detections": 47,
+        "weeks": 2,
+        "tested": 157,
+        "positive": 47,
+        "testWeeks": 2
+      },
+      "2019-06": {
+        "detections": 10,
+        "weeks": 1,
+        "tested": 47,
+        "positive": 10,
+        "testWeeks": 1
+      },
+      "2019-07": {
+        "detections": 11,
+        "weeks": 2,
+        "tested": 58,
+        "positive": 11,
+        "testWeeks": 2
+      },
+      "2019-09": {
+        "detections": 50,
+        "weeks": 2,
+        "tested": 133,
+        "positive": 50,
+        "testWeeks": 2
+      },
+      "2019-11": {
+        "detections": 37,
+        "weeks": 1,
+        "tested": 101,
+        "positive": 37,
+        "testWeeks": 1
+      },
+      "2019-12": {
+        "detections": 32,
+        "weeks": 1,
+        "tested": 80,
+        "positive": 32,
+        "testWeeks": 1
+      },
+      "2020-01": {
+        "detections": 27,
+        "weeks": 1,
+        "tested": 72,
+        "positive": 27,
+        "testWeeks": 1
+      },
+      "2020-02": {
+        "detections": 19,
+        "weeks": 1,
+        "tested": 30,
+        "positive": 19,
+        "testWeeks": 1
+      },
+      "2020-03": {
+        "detections": 18,
+        "weeks": 1,
+        "tested": 48,
+        "positive": 18,
+        "testWeeks": 1
+      },
+      "2020-04": {
+        "detections": 15,
+        "weeks": 1,
+        "tested": 40,
+        "positive": 15,
+        "testWeeks": 1
+      },
+      "2020-06": {
+        "detections": 19,
+        "weeks": 2,
+        "tested": 95,
+        "positive": 19,
+        "testWeeks": 2
+      },
+      "2020-07": {
+        "detections": 7,
+        "weeks": 1,
+        "tested": 37,
+        "positive": 7,
+        "testWeeks": 1
+      },
+      "2020-08": {
+        "detections": 11,
+        "weeks": 1,
+        "tested": 51,
+        "positive": 11,
+        "testWeeks": 1
+      },
+      "2020-09": {
+        "detections": 16,
+        "weeks": 1,
+        "tested": 69,
+        "positive": 16,
+        "testWeeks": 1
+      },
+      "2020-11": {
+        "detections": 18,
+        "weeks": 2,
+        "tested": 160,
+        "positive": 18,
+        "testWeeks": 2
+      },
+      "2021-01": {
+        "detections": 31,
+        "weeks": 1,
+        "tested": 80,
+        "positive": 31,
+        "testWeeks": 1
+      },
+      "2021-02": {
+        "detections": 25,
+        "weeks": 1,
+        "tested": 80,
+        "positive": 25,
+        "testWeeks": 1
+      },
+      "2021-03": {
+        "detections": 22,
+        "weeks": 1,
+        "tested": 80,
+        "positive": 22,
+        "testWeeks": 1
+      },
+      "2021-04": {
+        "detections": 17,
+        "weeks": 1,
+        "tested": 53,
+        "positive": 17,
+        "testWeeks": 1
+      },
+      "2021-05": {
+        "detections": 12,
+        "weeks": 1,
+        "tested": 44,
+        "positive": 12,
+        "testWeeks": 1
+      },
+      "2021-06": {
+        "detections": 7,
+        "weeks": 1,
+        "tested": 37,
+        "positive": 7,
+        "testWeeks": 1
+      },
+      "2021-07": {
+        "detections": 4,
+        "weeks": 1,
+        "tested": 36,
+        "positive": 4,
+        "testWeeks": 1
+      },
+      "2021-08": {
+        "detections": 2,
+        "weeks": 1,
+        "tested": 19,
+        "positive": 2,
+        "testWeeks": 1
+      },
+      "2021-09": {
+        "detections": 7,
+        "weeks": 1,
+        "tested": 15,
+        "positive": 7,
+        "testWeeks": 1
+      },
+      "2021-10": {
+        "detections": 15,
+        "weeks": 1,
+        "tested": 35,
+        "positive": 15,
+        "testWeeks": 1
+      },
+      "2021-11": {
+        "detections": 27,
+        "weeks": 1,
+        "tested": 80,
+        "positive": 27,
+        "testWeeks": 1
+      },
+      "2021-12": {
+        "detections": 31,
+        "weeks": 1,
+        "tested": 80,
+        "positive": 31,
+        "testWeeks": 1
+      },
+      "2022-01": {
+        "detections": 0,
+        "weeks": 2,
+        "tested": 160,
+        "positive": 0,
+        "testWeeks": 2
+      },
+      "2022-02": {
+        "detections": 0,
+        "weeks": 1,
+        "tested": 80,
+        "positive": 0,
+        "testWeeks": 1
+      },
+      "2022-04": {
+        "detections": 0,
+        "weeks": 1,
+        "tested": 80,
+        "positive": 0,
+        "testWeeks": 1
+      },
+      "2022-08": {
+        "detections": 4,
+        "weeks": 1,
+        "tested": 27,
+        "positive": 4,
+        "testWeeks": 1
+      },
+      "2022-09": {
+        "detections": 0,
+        "weeks": 1,
+        "tested": 47,
+        "positive": 0,
+        "testWeeks": 1
+      },
+      "2022-10": {
+        "detections": 0,
+        "weeks": 1,
+        "tested": 59,
+        "positive": 0,
+        "testWeeks": 1
+      },
+      "2022-11": {
+        "detections": 0,
+        "weeks": 1,
+        "tested": 94,
+        "positive": 0,
+        "testWeeks": 1
+      },
+      "2022-12": {
+        "detections": 0,
+        "weeks": 1,
+        "tested": 100,
+        "positive": 0,
+        "testWeeks": 1
+      },
+      "2023-01": {
+        "detections": 39,
+        "weeks": 2,
+        "tested": 351,
+        "positive": 39,
+        "testWeeks": 2
+      },
+      "2023-02": {
+        "detections": 5,
+        "weeks": 1,
+        "tested": 89,
+        "positive": 5,
+        "testWeeks": 1
+      },
+      "2023-04": {
+        "detections": 6,
+        "weeks": 1,
+        "tested": 33,
+        "positive": 6,
+        "testWeeks": 1
+      },
+      "2023-05": {
+        "detections": 8,
+        "weeks": 1,
+        "tested": 37,
+        "positive": 8,
+        "testWeeks": 1
+      },
+      "2023-06": {
+        "detections": 2,
+        "weeks": 1,
+        "tested": 21,
+        "positive": 2,
+        "testWeeks": 1
+      },
+      "2023-07": {
+        "detections": 0,
+        "weeks": 2,
+        "tested": 46,
+        "positive": 0,
+        "testWeeks": 2
+      },
+      "2023-09": {
+        "detections": 7,
+        "weeks": 1,
+        "tested": 52,
+        "positive": 7,
+        "testWeeks": 1
+      },
+      "2024-01": {
+        "detections": 33,
+        "weeks": 2,
+        "tested": 334,
+        "positive": 33,
+        "testWeeks": 2
+      },
+      "2024-07": {
+        "detections": 0,
+        "weeks": 1,
+        "tested": 106,
+        "positive": 0,
+        "testWeeks": 1
+      },
+      "2024-09": {
+        "detections": 2,
+        "weeks": 1,
+        "tested": 137,
+        "positive": 2,
+        "testWeeks": 1
+      },
+      "2024-11": {
+        "detections": 6,
+        "weeks": 1,
+        "tested": 183,
+        "positive": 6,
+        "testWeeks": 1
+      },
+      "2024-12": {
+        "detections": 33,
+        "weeks": 2,
+        "tested": 422,
+        "positive": 33,
+        "testWeeks": 2
+      },
+      "2025-01": {
+        "detections": 17,
+        "weeks": 1,
+        "tested": 192,
+        "positive": 17,
+        "testWeeks": 1
+      },
+      "2025-02": {
+        "detections": 15,
+        "weeks": 1,
+        "tested": 184,
+        "positive": 15,
+        "testWeeks": 1
+      },
+      "2025-03": {
+        "detections": 4,
+        "weeks": 2,
+        "tested": 312,
+        "positive": 4,
+        "testWeeks": 2
+      },
+      "2025-04": {
+        "detections": 8,
+        "weeks": 2,
+        "tested": 328,
+        "positive": 8,
+        "testWeeks": 2
+      },
+      "2025-06": {
+        "detections": 0,
+        "weeks": 1,
+        "tested": 141,
+        "positive": 0,
+        "testWeeks": 1
+      },
+      "2025-07": {
+        "detections": 0,
+        "weeks": 1,
+        "tested": 162,
+        "positive": 0,
+        "testWeeks": 1
+      },
+      "2025-09": {
+        "detections": 1,
+        "weeks": 1,
+        "tested": 220,
+        "positive": 1,
+        "testWeeks": 1
+      },
+      "2025-12": {
+        "detections": 67,
+        "weeks": 2,
+        "tested": 832,
+        "positive": 67,
+        "testWeeks": 2
+      },
+      "2026-01": {
+        "detections": 32,
+        "weeks": 1,
+        "tested": 314,
+        "positive": 32,
+        "testWeeks": 1
+      },
+      "2026-02": {
+        "detections": 22,
+        "weeks": 1,
+        "tested": 287,
+        "positive": 22,
+        "testWeeks": 1
+      },
+      "2026-03": {
+        "detections": 2,
+        "weeks": 2,
+        "tested": 444,
+        "positive": 2,
+        "testWeeks": 2
+      },
+      "2026-04": {
+        "detections": 6,
+        "weeks": 2,
+        "tested": 642,
+        "positive": 6,
+        "testWeeks": 2
+      }
+    }
+  }
+}

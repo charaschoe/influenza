@@ -2,341 +2,155 @@
 
 ## Interactive Data Visualization Dashboard
 
-_Advanced Spiral Timeline Visualization with Real-time Settings Control_
+_An interactive spiral timeline of influenza seasons across six countries_
 
-![Project Preview](https://neu-blush.vercel.app/)
+[![Project preview showing six colored series around a twelve-month calendar](docs/preview.png)](https://neu-blush.vercel.app/)
 
 ## Overview
 
-A sophisticated interactive dashboard visualizing WHO FluNet data (2009-2024) across six strategically selected nations. Features a revolutionary spiral timeline design with real-time customizable settings, advanced comparison tools, and comprehensive seasonal risk analysis algorithms.
+When do flu seasons line up? INFLUENZA explores that question with monthly observations from [WHO FluNet](https://www.who.int/tools/flunet/). Follow one color around the spiral to see a country's seasonal rhythm, or look across the colors to find months when several countries recorded their annual highs.
+
+The project started in 2024 in Programmiertes Entwerfen 2 at HfG Schwäbisch Gmünd. I continue to revisit its data, design and interactions. The original radial calendar and six country colors remain at the center of the project.
 
 ## Creator
 
-**[Jonas Wienberg](https://jonaswienberg.me)** - Interactive Data Visualization Specialist
+**[Jonas Wienberg](https://jonaswienberg.me)** · [Portfolio and project process](https://jonaswienberg.me/influenza-1)
 
 ## Nations Tracked
 
--   🇩🇪 **Germany** - Central European temperate pattern
--   🇮🇸 **Iceland** - Arctic climate influenza dynamics
--   🇮🇷 **Iran** - Middle Eastern seasonal variations
--   🇯🇵 **Japan** - East Asian monsoon influence
--   🇰🇵 **North Korea** - Continental climate patterns
--   🇦🇪 **UAE** - Desert tropical dual-peak dynamics
+| Country | Color | Months with detections reported, including zeros | Months with test positivity |
+| --- | --- | ---: | ---: |
+| 🇩🇪 Germany | Yellow | 214 | 213 |
+| 🇮🇸 Iceland | Violet | 175 | 175 |
+| 🇮🇷 Iran | Peach | 215 | 210 |
+| 🇯🇵 Japan | Red | 215 | 20 |
+| 🇰🇵 North Korea | Turquoise | 80 | 80 |
+| 🇦🇪 United Arab Emirates | Blue | 84 | 84 |
 
-## Revolutionary Features
+The snapshot retrieved 13 December 2026 covers January 2009 through November 2026. A month can have just one reporting week. Japan has broad coverage for detections but relatively few reports with usable test totals. North Korea's latest usable detection month in this snapshot is April 2026.
 
-### 🎛️ Text-Only Settings Panel
+## Features
 
-**Full-Screen Overlay Interface**
+### 🌀 Spiral Timeline
 
--   **Real-time Live Previews**: Interactive preview boxes showing changes instantly
--   **Color-neutral Design**: Focus on functionality over aesthetics
--   **Persistent Settings**: localStorage integration for user preference retention
--   **Accessibility First**: High contrast mode and customizable visual elements
+- Each 30° slice represents a month. January starts at twelve o’clock.
+- Time moves clockwise and outward, one full turn per year.
+- Each country has a fixed position within every slice. Open dots represent reported zeros. Gaps represent unavailable observations.
+- A Swiss grid frames the spiral with a country legend, comparison views and an interactive timeline.
 
-#### Display Settings
+### 📊 Data Views
 
--   **Data Point Sizing**: 5px → 20px with live size comparison previews
--   **Opacity Control**: 30% → 100% with real-time transparency demonstration
--   **Background Brightness**: Dark (50%) → Bright (130%) with visual indicators
+| View | What it shows |
+| --- | --- |
+| Seasonal intensity | Monthly detections relative to the country's highest reported month across the entire dataset. Filtering leaves this scale fixed. |
+| Annual peaks | Each country's largest positive monthly count in each calendar year. Tied months are included. |
+| Shared peaks | Two or more countries with an annual peak in the same month and year. |
+| Test positivity | The share of processed specimens with influenza detections in eligible reports. |
 
-#### Animation & Interaction
-
--   **Smooth Transitions**: Configurable animation speeds
--   **Grid Line Toggle**: Show/hide radial reference lines
--   **Month Label Control**: Dynamic label visibility management
-
-#### Tooltip Behavior
-
--   **Response Timing**: Instant → 1 second delay options
--   **Cursor Following**: Fixed position vs. mouse-tracking tooltips
--   **Enhanced Content**: Rich data with change calculations and risk visualizations
-
-#### Accessibility & Data
-
--   **High Contrast Mode**: Enhanced visibility for accessibility compliance
--   **Zero Value Display**: Show/hide countries with no reported data
--   **Scaling Methods**: Global, yearly, or adaptive data normalization
-
-### 🌀 Advanced Spiral Timeline
-
-**Revolutionary Circular Data Architecture**
-
--   **12-Month Cycles**: Each complete rotation = 1 year
--   **Multi-Year Spiral**: Full 2012-2020 data range displayed at once
--   **Radial Positioning**: Month-based angular positioning with country clustering
--   **Dynamic Scaling**: Real-time data point sizing based on selected metrics
-
-### 📊 Comprehensive Data Metrics
-
-1. **Positive Test Share** - Laboratory confirmation rates
-2. **Influenza-like Illnesses (ILI)** - Clinical symptom reporting
-3. **Acute Respiratory Infections (ARI)** - Broader respiratory illness tracking
-4. **Severe ARI Cases & Deaths** - Critical outcome monitoring
-5. **ILI per 1000 Outpatients** - Population-normalized incidence rates
-6. **Seasonal Risk Patterns** - AI-enhanced predictive risk scoring (0-100)
-
-### 🤖 Seasonal Risk Algorithm
-
-**Advanced Multi-Factor Analysis**
-
--   **25% Predictability Score**: Pattern consistency across years
--   **45% Global Severity Weight**: Relative intensity compared to worldwide data
--   **15% Seasonal Timing Bonus**: Peak occurrence during typical flu season
--   **15% Seasonal Strength**: Variation pattern analysis
--   **Percentile-based Scaling**: Non-linear distribution for better differentiation
--   **Risk Categories**: Very High (70+), High (50-69), Moderate (30-49), Low (15-29), Very Low (<15)
+For both peak views, a country needs at least eight months of detection reports in a year. This is a project design choice. Missing weeks, incomplete years and changes in testing can move the apparent peak. A calendar year can include parts of two flu seasons.
 
 ### 🔍 Country Analysis Tools
 
-**Multi-Modal Comparison System**
+Select countries to compare them directly. In Shared peaks, selecting two or more countries limits the comparison to that group. Selecting just one shows its overlaps with any of the other five.
 
--   **Monthly Comparison**: Deep-dive single month analysis across countries
--   **Seasonal Overview**: Winter/summer pattern comparisons
--   **Seasonal Risk Analysis**: Seasonal risk threshold filtering and insights generation
+Try **Show on chart**. In January 2017, Japan, North Korea, Germany and Iceland each recorded their highest monthly detection count of that year. The arrow cycles through other examples calculated from the data.
 
 ## Technical Architecture
 
-### 🏗️ Core Components
+### Core Components
 
--   **Visualization Engine**: Custom gmynd.js/jQuery implementation
--   **Data Processing**: 49,890+ cleaned WHO FluNet records
--   **Settings Management**: Real-time configuration system with localStorage persistence
--   **Animation System**: Configurable transitions with performance optimization
--   **Responsive Design**: Full-screen overlay interfaces with mobile considerations
+The project uses HTML, CSS, native JavaScript modules and SVG. It runs as a static site without a bundler or runtime library. The original prototype used jQuery and gmynd.js.
 
-### 📈 Performance Metrics
+The browser loads a compact monthly JSON extract. A separate Python script handles the WHO download and aggregation. The SVG keeps the same dots mounted during filtering, so the calendar stays in place. Transitions respect reduced motion.
 
--   **Codebase**: 1,900+ lines of optimized JavaScript
--   **Load Time**: <1.5s average (Chromium testing)
--   **Data Coverage**: 7/64 FluNet categories comprehensively mapped
--   **Memory Efficiency**: Dynamic DOM management with cleanup procedures
--   **Browser Compatibility**: ES6+ with graceful degradation
+### Design System
 
-### 🎨 Design System
-
-**Cultural Color Integration**
-Each nation maintains visual identity through carefully derived color schemes:
-
-**Germany** - Yellow from national flag (black-red-gold)
-**Japan** - Red representing the rising sun
-**Iceland** - Purple representing the blue from Icelandic flag  
-**North Korea** - Cyan representing Korean flag blue
-**UAE** - Sky blue representing unity and the sky
-**Iran** - Orange representing Persian cultural warmth
-
-#### UAE
-
--   Vertical pan-Arab red/green/white bands
--   Traditional color symbolism
-
-#### Iran
-
--   Green/white/red stripes
--   Emblem integration
-
-#### Iceland
-
--   Nordic cross blue/red intersections
--   Traditional flag elements
+[Geist](https://vercel.com/font) is served locally. The six colors retain the identities of the original university presentation. Dot brightness uses a square-root curve to distinguish low values. View data gives the exact counts and percentages behind the marks.
 
 ## Live Demo
 
-Visit the interactive dashboard at: [https://neu-blush.vercel.app/](https://neu-blush.vercel.app/)
+[Open INFLUENZA on Vercel](https://neu-blush.vercel.app/) · The public demo follows the production branch.
 
 ## Development
 
--   Course: Programmiertes Entwerfen 2
--   Version Control: Git
--   Deployment: Vercel
--   Iterative Development Process
+- Course · Programmiertes Entwerfen 2
+- Version control · Git
+- Deployment · Vercel
 
-## Credits
+Serve the repository over HTTP to load the modules and data.
 
-Created by Jonas Wienberg
+```sh
+python3 -m http.server 8000
+```
 
----
+Open [localhost:8000](http://localhost:8000). Run the tests with Python 3 and Node.js 22.7 or later.
 
-© 2026 All Rights Reserved
+```sh
+python3 -m unittest discover -s tests
+node --test tests/*.mjs
+```
 
 ## Function Documentation
 
-### Core Visualization Functions
-
-#### `draw()`
-
-**Main rendering function**
-
--   Clears canvas and redraws all visual elements
--   Applies current settings for dot size, opacity, transitions
--   Handles data filtering, scaling, and positioning
--   Manages zero-value display based on user preferences
--   Integrates seasonal risk color coding and tooltips
-
-#### `drawGridLines()`
-
-**Radial grid system**
-
--   Creates 12 radial lines from center to edge (one per month)
--   Respects `showGridLines` setting for dynamic visibility
--   Provides visual reference for month positioning
--   Uses 375px radius with configurable line styling
-
-#### `createMonthLabels()`
-
-**Dynamic month labeling**
-
--   Positions month names around spiral perimeter
--   Controlled by `showMonthLabels` setting
--   400px radius positioning for optimal visibility
--   Responsive to settings changes with instant updates
-
-#### `calculateSeasonalRiskPatterns()`
-
-**Advanced risk analysis engine**
-
--   Processes all historical data for predictability scoring
--   Applies global normalization and percentile scaling
--   Generates 0-100 risk scores with non-linear distribution
--   Creates seasonal bonus calculations for winter months
--   Stores results in main data array for visualization
-
-### Settings Management System
-
-#### `initializeSettings()`
-
-**Complete settings infrastructure**
-
--   Loads saved preferences from localStorage
--   Initializes default values for all configuration options
--   Sets up event handlers for text-based setting options
--   Manages live preview updates and visual feedback
--   Handles settings persistence and restoration
-
-#### `updateVisualizationSettings(settings)`
-
-**Real-time settings application**
-
--   Updates global settings variables
--   Applies background brightness filters
--   Manages high contrast mode styling
--   Updates existing dot properties (size, opacity, transitions)
--   Controls grid lines and month labels visibility
--   Handles tooltip behavior modifications
-
-#### `updateLiveExamples(settings)`
-
-**Dynamic preview system**
-
--   Updates live preview boxes in settings panel
--   Highlights current size selection in preview dots
--   Updates text indicators for current values
--   Provides real-time feedback during settings changes
--   Maintains visual consistency across all preview elements
-
-### Comparison Analysis Functions
-
-#### `runSeasonalRiskAnalysis()`
-
-**Risk pattern analysis engine**
-
--   Filters data by selected year and risk threshold
--   Generates comparative risk insights across countries
--   Creates visual risk distribution charts
--   Provides interpretive analysis text
--   Handles edge cases and data validation
-
-#### `displaySeasonalRiskAnalysis(riskData, year, threshold)`
-
-**Risk visualization renderer**
-
--   Creates detailed country risk breakdowns
--   Generates visual risk bars and category indicators
--   Produces analytical insights and pattern recognition
--   Formats results for user-friendly presentation
--   Integrates with main visualization color schemes
+| Function | Responsibility |
+| --- | --- |
+| `aggregate()` | Validate weekly source rows and build monthly totals for the six countries. |
+| `calendar()` | Build country-month records, reporting coverage, intensities and shared peaks. |
+| `position()` | Place dots inside the correct month and annual turn. |
+| `render()` | Update the chart, inspector, filters and active range. |
+| `inspect()` | Create the accessible monthly comparison table for the selection. |
 
 ## Usage Instructions
 
-### Getting Started
-
-1. **Open the visualization**: Navigate to the main dashboard
-2. **Choose metric**: Click any metric option from the left panel
-3. **Explore data**: Hover over data points for detailed tooltips
-
-### Customizing Settings
-
-1. **Open Settings**: Click "Settings" button (top-right)
-2. **Adjust preferences**: Click text options in each category
-3. **Live preview**: Watch changes in preview boxes immediately
-4. **Save settings**: Click "Save Settings" to persist preferences
-5. **Reset if needed**: Use "Reset to Defaults" to restore original settings
-
-### Advanced Features
-
--   **Country Analysis**: Use "Country Analysis" panel for detailed comparisons
--   **Seasonal Risk**: Select "Seasonal Risk Patterns" for AI-enhanced analysis
--   **Accessibility**: Enable high contrast mode for enhanced visibility
+1. Hover over a dot or tap it to see its value in the center. The legend shows the other countries for that month.
+2. Select a month label to isolate the same month across years. Select the center or **View data** for exact figures and reporting coverage.
+3. Select a year, drag across multiple years or extend a selection with Shift and the arrow keys.
+4. Choose **COVID-19** to read the surveillance context and compare 2019–2023.
+5. Press Escape to release a pinned observation. **Reset** restores all countries, years and the default view.
 
 ## Data Sources & Methodology
 
 ### WHO FluNet Integration
 
--   **Source**: World Health Organization Global Influenza Surveillance Network
--   **Coverage**: 2009-2024 comprehensive reporting
--   **Processing**: Advanced cleaning, normalization, and enhancement algorithms
--   **Quality**: 49,890+ validated data points across 6 countries and 7 metrics
+The source is the [WHO FluNet weekly CSV](https://xmart-api-public.who.int/FLUMART/VIW_FNT?$format=csv). See the [WHO data dictionary](https://www.who.int/tools/flunet/) for field definitions. The original monthly 2024 export remains in `data/influenza_six.js` for reference. It uses different definitions and is kept separate from the new series.
 
-### Seasonal Risk Algorithm Details
+To refresh the snapshot, run the command below and review the reported coverage, tests and README counts before publishing.
 
-The proprietary seasonal risk algorithm uses sophisticated statistical methods:
+```sh
+python3 scripts/refresh.py
+```
 
-1. **Predictability Analysis**: Calculates coefficient of variation across years
-2. **Global Severity**: Uses percentile ranking against worldwide data
-3. **Seasonal Timing**: Applies bonus scoring for winter peak months
-4. **Pattern Strength**: Measures seasonal variation amplitude
-5. **Non-linear Scaling**: Applies logarithmic transformation for score distribution
+An optional local FluNet CSV path uses the file's modification date as the retrieval date. The app displays the latest usable month from the data. There is no update on page load.
+
+- Assign each reporting week to the calendar month of its ISO Monday. Four and five-week months can differ in volume.
+- Sum `INF_ALL` from the rows flagged by `PSOURCE_SUBTYPE_INF` for the detection series. This is a project choice for the detection series.
+- For positivity, use `PSOURCE_PPOS_INF`. Divide summed detections by summed processed specimens (`SPEC_PROCESSED_NB`) from paired rows. Skip missing pairs, nonpositive denominators and counts above the number processed. Processing and collection may occur in different weeks.
+- For either series, use `NOTDEFINED` rows only when the corresponding preferred flag is absent for that country-week. When several sources are preferred, their counts contribute to the total and the week is counted once.
+- Missing observations remain missing. Test positivity and the detection series can use different reports. Testing volume and surveillance practices differ substantially between countries.
+
+### COVID-19 and interpretation
+
+The 2020–2022 marker gives context for the pandemic. Testing priorities, care-seeking behavior and influenza transmission changed during this period. See [WHO influenza update 408](https://cdn.who.int/media/docs/default-source/influenza/influenza-updates/2021/2021_12_06_surveillance_update_408.pdf).
+
+These are laboratory surveillance figures. They cannot establish population illness rates, transmission between countries or how often COVID-19 was mistaken for influenza. No COVID-19 counts are added or subtracted.
 
 ## File Structure
 
-```
-/
-├── index.html              # Main application interface
-├── README.md               # This documentation
-├── css/
-│   └── styles.css         # Complete styling with overlay system
-├── js/
-│   └── script.js          # Core functionality (1900+ lines)
-├── data/
-│   └── influenza_six.js   # Processed WHO data
-└── lib/
-    ├── gmynd.js          # Mathematical utilities
-    └── jquery-3.7.1.min.js # jQuery framework
-```
+- `index.html` and `css/styles.css` — layout, controls and responsive styling
+- `js/model.js` and `js/script.js` — calendar math and interactions
+- `data/monthly.json` — current snapshot
+- `scripts/refresh.py` — repeatable WHO import
+- `tests/` — aggregation, geography of the dots and peak logic
 
 ## Browser Compatibility
 
--   **Chrome/Chromium**: Fully supported (recommended)
--   **Firefox**: Fully supported
--   **Safari**: Fully supported
--   **Edge**: Fully supported
--   **Mobile**: Responsive design with touch optimization
+Use a current browser with SVG, JavaScript modules, CSS container queries and native dialogs. The calendar supports pointer, keyboard and touch input.
 
-## Performance Considerations
+## Credits, License & Attribution
 
--   **Memory Management**: Dynamic DOM cleanup prevents memory leaks
--   **Animation Optimization**: Configurable transitions for performance tuning
--   **Data Caching**: Efficient data structure for rapid metric switching
--   **Lazy Loading**: On-demand calculation for complex seasonal risk analysis
+- **Creator** · Jonas Wienberg
+- **Data** · [WHO FluNet](https://www.who.int/tools/flunet/)
+- **Typography** · [Geist by Vercel](https://vercel.com/font), [SIL Open Font License](fonts/OFL.txt)
+- **Hosting** · Vercel
 
-## License & Attribution
-
--   **Creator**: Jonas Wienberg
--   **Data**: WHO FluNet (World Health Organization)
--   **Framework**: jQuery, gmynd.js
--   **Hosting**: Vercel platform
--   **Analytics**: Vercel Analytics integration
-
----
-
-_Last Updated: April 2026 — Cleanup: removed unused year control_
+© 2026 Jonas Wienberg. All rights reserved for the original project. Third-party resources retain their respective terms.
