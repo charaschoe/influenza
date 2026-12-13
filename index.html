@@ -15,6 +15,7 @@
   <main>
     <div id="status" role="status"></div>
     <div id="workspace" hidden>
+      <button id="enter" aria-label="Explore influenza across six countries"></button>
       <header class="reveal">
         <h1><button data-dialog="guide" aria-label="Influenza · How to read">Influenza <span>ⓘ</span></button></h1>
         <button id="reset" hidden>Reset</button>
@@ -23,7 +24,6 @@
       </header>
       <section id="chart" aria-label="Spiral calendar">
         <svg id="plot" viewBox="0 0 800 800" aria-hidden="true"></svg>
-        <button id="enter" aria-label="Explore influenza across six countries"></button>
         <div id="months" class="reveal"></div>
         <button class="reveal" id="center" data-dialog="records" aria-label="View data"></button>
       </section>
@@ -68,7 +68,7 @@
     <h3>Follow a country</h3>
     <p>Each color always occupies the same position in a slice. Select one or more countries to isolate them. Stronger colors show higher values. By default, each country’s busiest month sets its scale. An open circle means zero. A gap means no usable report.</p>
     <h3>Compare a month</h3>
-    <p>Choose a month to trace it across years. Select a dot to see its date and value. Select the center or View data to compare exact figures and reporting coverage. Select again or press Escape to release the focus.</p>
+    <p>Choose a month to trace it across years. Tap a dot for its date and value. For a larger target, tap a month name, then the center to browse the figures by year and country. Tap the month again or press Escape to release the focus.</p>
     <h3>Explore time</h3>
     <p>Open Compare to switch views. Choose one year or drag across a range. With a keyboard, select a year and Shift-click another or use Shift and the arrow keys. The dots stay in place as you filter.</p>
     <h3>Read the gaps</h3>

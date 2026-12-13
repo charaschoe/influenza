@@ -1,6 +1,6 @@
 # INFLUENZA
 
-## Interactive Data Visualization Dashboard
+## Interactive influenza calendar
 
 _An interactive spiral timeline of influenza seasons across six countries_
 
@@ -22,7 +22,7 @@ The project started in 2024 in Programmiertes Entwerfen 2 at HfG Schwäbisch Gm�
 | --- | --- | ---: | ---: |
 | 🇩🇪 Germany | Yellow | 214 | 213 |
 | 🇮🇸 Iceland | Violet | 175 | 175 |
-| 🇮🇷 Iran | Peach | 215 | 210 |
+| 🇮🇷 Iran | Orange | 215 | 210 |
 | 🇯🇵 Japan | Red | 215 | 20 |
 | 🇰🇵 North Korea | Turquoise | 80 | 80 |
 | 🇦🇪 United Arab Emirates | Blue | 84 | 84 |
@@ -36,7 +36,7 @@ The snapshot retrieved 13 December 2026 covers January 2009 through November 202
 - Each 30° slice represents a month. January starts at twelve o’clock.
 - Time moves clockwise and outward, one full turn per year.
 - Each country has a fixed position within every slice. Open dots represent reported zeros. Gaps represent unavailable observations.
-- The opening shows only the colored dots on white. Click or tap the spiral to reveal the months, country legend and intensity of each observation. Select **Compare** to bring up the four views and timeline.
+- The opening shows only the colored dots on white. Click or tap anywhere to reveal the months, country legend and intensity of each observation. Select **Compare** to bring up the four views and timeline.
 
 ### 📊 Data Views
 
@@ -65,6 +65,8 @@ The browser loads a compact monthly JSON extract. A separate Python script handl
 
 ### Design System
 
+[Design notes](docs/design.md) cover the radial grid, country palette, mobile layouts and interaction sequence.
+
 [Geist](https://vercel.com/font) is served locally. The six colors retain the identities of the original university presentation. After the first click, dot opacity uses a square-root curve to distinguish low values. View data gives the exact counts and percentages behind the marks.
 
 ## Live Demo
@@ -90,6 +92,12 @@ python3 -m unittest discover -s tests
 node --test tests/*.mjs
 ```
 
+For browser checks, serve the site on port 8000 and run the following with Playwright, Chrome and the Playwright WebKit browser installed. The optional argument can point to another preview URL.
+
+```sh
+node tests/browser.cjs http://127.0.0.1:8000/
+```
+
 ## Function Documentation
 
 | Function | Responsibility |
@@ -102,11 +110,15 @@ node --test tests/*.mjs
 
 ## Usage Instructions
 
-1. Click the spiral or focus it and press Enter. Hover over a dot or tap it to see its value in the center. The legend shows the other countries for that month.
+1. Click anywhere or focus the opening button and press Enter. Hover over a dot or tap it to see its value in the center. The legend shows the other countries for that month.
 2. Select a month label to isolate the same month across years. Select the center or **View data** for exact figures and reporting coverage.
 3. Open **Compare**. Select a year, drag across multiple years or extend a selection with Shift and the arrow keys.
 4. Choose **COVID-19** to read the surveillance context and compare 2019–2023.
 5. Press Escape to release a pinned observation. **Reset** restores all countries, years and the default view. The × returns to the unlabeled spiral.
+
+### On a phone
+
+Tap anywhere to start. Tap a dot to pin it, or tap a month label and then the centre to browse that month across years. Scroll through the observations vertically. Tap **Compare** to open the timeline, then tap a year or drag across years. Turn the phone sideways to put the controls beside the spiral on most phones.
 
 ## Data Sources & Methodology
 

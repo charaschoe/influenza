@@ -55,7 +55,7 @@ function start(data) {
     comparison.hidden = !open
     $('#compare').setAttribute('aria-expanded', open)
     workspace.classList.toggle('comparing', open)
-    if (open && matchMedia('(max-width: 760px)').matches) {
+    if (open && matchMedia('(max-width: 760px), (max-height: 540px)').matches) {
       comparison.scrollIntoView({block: 'nearest'})
     }
   }
@@ -117,6 +117,8 @@ function start(data) {
     const b = button('#months', name)
     b.setAttribute('aria-label', name)
     b.dataset.short = name.slice(0,3)
+    b.style.setProperty('--dx', (x - 400) / 380)
+    b.style.setProperty('--dy', (y - 400) / 380)
     b.style.left = x / 8 + '%'
     b.style.top = y / 8 + '%'
     const target = slices[month]
@@ -151,7 +153,7 @@ function start(data) {
     if (radius < 106 || radius > 355) return null
     const angle = (Math.atan2(y - 400, x - 400) * 180 / Math.PI + 450) % 360
     const month = Math.floor(angle / 30)
-    let target = slices[month], distance = 9 ** 2
+    let target = slices[month], distance = (event.pointerType === 'touch' ? 13 : 9) ** 2
     for (const p of points) {
       if (p.month !== month || !inRange(p) || !included(p) || value(p) == null) continue
       const d = (x - p.x) ** 2 + (y - p.y) ** 2
@@ -267,11 +269,13 @@ function start(data) {
     const filtered = points.filter(p => inRange(p) && included(p) && activeMonth(p,focus)
       && (!focus?.year || focus.year === p.year))
     $('#scope').textContent = focus?.year ? label(focus) : (focus ? months[focus.month] + ' · ' : '') + span()
+    const labels = $$('#records th').map(th => th.textContent)
     $('tbody').innerHTML = filtered.map(p => {
       const ratio = p.tested ? number(p.positive) + ' / ' + number(p.tested) : '—'
       const peak = p.coverage < 8 || p.intensity == null ? '—' : p.peak ? 'Yes' : 'No'
       return '<tr>' + [label(p), p.name, number(p.detections), number(p.weeks), p.coverage,
-        peak, ratio, number(p.testWeeks), percent(p.positivity)].map(v => '<td>' + v + '</td>').join('') + '</tr>'
+        peak, ratio, number(p.testWeeks), percent(p.positivity)].map((v,i) =>
+          '<td data-label="' + labels[i] + '">' + v + '</td>').join('') + '</tr>'
     }).join('')
   }
   for (const button of $$('[data-dialog]')) button.onclick = () => {
@@ -331,7 +335,7 @@ function start(data) {
     if (focus?.code) {
       title = focus.name
       main = format(focus)
-      detail = (mode === 'positivity' ? 'positive' : 'detections') + ' · ' + months[focus.month].slice(0,3) + ' ' + focus.year
+      detail = (mode === 'positivity' ? 'positive' : 'detections') + ' <b>' + months[focus.month].slice(0,3) + ' ' + focus.year + '</b>'
     } else if (focus) {
       title = specific ? label(specific) : months[focus.month]
       main = binary ? peaks + (peaks === 1 ? ' peak' : ' peaks') : count + (count === 1 ? ' report' : ' reports')
@@ -345,7 +349,7 @@ function start(data) {
     $('#center').innerHTML = '<span>' + compactTitle + '</span>' +
       (main ? '<strong>' + main + '</strong>' : '') + (detail ? '<small>' + detail + '</small>' : '')
     $('#center').classList.toggle('active', !!focus || !count)
-    $('#center').setAttribute('aria-label', [title, main, detail, 'View data'].join(' '))
+    $('#center').setAttribute('aria-label', [title, main, $('#center small')?.textContent, detail === 'View data' ? '' : 'View data'].filter(Boolean).join(' '))
   }
   $('#status').hidden = true
   $('#workspace').hidden = false
